@@ -1,0 +1,12 @@
+From: Kavya <kavya@pioneer.example>
+Date: 2027-03-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2504; amount ₹70,800.00; paid on 07/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Pioneer Chemicals Private Limited

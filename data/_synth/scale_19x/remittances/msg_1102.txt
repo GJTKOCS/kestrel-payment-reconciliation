@@ -1,0 +1,10 @@
+From: Hari <hari@kesari.example>
+Date: 2027-04-18
+
+Hi team,
+
+Payment for inv 2624, amount ₹0.19 lakh, paid on 18/04/2027. 
+
+Regards,
+Hari
+Kesari Packaging LLP

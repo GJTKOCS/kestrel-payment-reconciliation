@@ -1,0 +1,12 @@
+From: Sanjay <sanjay@vega.example>
+Date: 2027-03-14
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #948; amount INR 47,200.00; paid on 14 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Sanjay
+Vega Engineering LLP

@@ -1,0 +1,12 @@
+From: Pooja <pooja@frontier.example>
+Date: 2027-03-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2596; amount ₹69,384.00; paid on 12/03/2027. We have deducted the 2% early-payment discount of Rs.1,416.00 from the invoice total of INR 70,800.00.
+
+Kindly confirm receipt.
+
+Regards,
+Pooja
+Frontier Logistics Private Limited

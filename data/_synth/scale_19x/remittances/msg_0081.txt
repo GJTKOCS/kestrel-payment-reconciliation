@@ -1,0 +1,12 @@
+From: Arjun <arjun@ember.example>
+Date: 2027-01-21
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #363; amount Rs.1,78,725.75; paid on 19/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Ember Healthcare Pvt. Ltd.

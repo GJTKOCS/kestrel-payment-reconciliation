@@ -1,0 +1,10 @@
+From: Farhan <farhan@horizon.example>
+Date: 2027-04-23
+
+Hi team,
+
+Payment for inv 2010, #2011, amount ₹0.70 lakh, paid on 22/04/2027, utr 642565677589. 
+
+Regards,
+Farhan
+Horizon Packaging LLP

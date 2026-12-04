@@ -1,0 +1,12 @@
+From: Farhan <farhan@cobalt.example>
+Date: 2027-03-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 348; amount INR 14,160.00; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Cobalt Foods Pvt Ltd

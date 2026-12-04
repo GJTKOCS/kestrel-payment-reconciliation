@@ -1,0 +1,10 @@
+From: Grace <grace@lumina.example>
+Date: 2027-05-06
+
+Hi team,
+
+Payment for inv 73, amount ₹29,040.98, paid on 06 may, utr 642590924974. 
+
+Regards,
+Grace
+Lumina Software LLP

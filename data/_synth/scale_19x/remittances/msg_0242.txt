@@ -1,0 +1,12 @@
+From: Hari <hari@kesari.example>
+Date: 2026-12-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 647; amount ₹0.71 lakh; paid on 06 Dec. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Kesari Packaging LLP

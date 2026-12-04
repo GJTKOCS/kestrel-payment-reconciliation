@@ -1,0 +1,10 @@
+From: Lukas <lukas@dhruv.example>
+Date: 2027-03-29
+
+Hi team,
+
+Payment for inv 190, bill no. 191, ks/27-28/0192, amount rs.6,73,378.21, paid today, utr 642582596860. 
+
+Regards,
+Lukas
+Dhruv Electronics LLP

@@ -1,0 +1,12 @@
+From: Omar <omar@navkar.example>
+Date: 2027-04-30
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1476; amount ₹1,50,158.51; paid on 29/04/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Omar
+Navkar Infra Pvt. Ltd.

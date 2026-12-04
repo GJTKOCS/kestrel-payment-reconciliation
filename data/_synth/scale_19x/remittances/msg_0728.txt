@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@zephyr.example>
+Date: 2027-04-16
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1576; amount ₹1.11 lakh; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil
+Zephyr Textiles SAS

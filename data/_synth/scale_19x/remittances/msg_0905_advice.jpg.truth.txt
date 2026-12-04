@@ -1,0 +1,14 @@
+PAYMENT ADVICE
+Nilgiri Software Private Limited
+Advice No: PA/42808    Date: 2027-01-12
+To: Kestrel Supplies Pvt Ltd - Accounts Receivable
+
+Sr  Particulars
+----------------------------------------
+1.  inv 2136, KS/27-28/2137, KS-2138, inv 2139
+----------------------------------------
+Total amount paid: INR 4,61,961.15
+Value date: 2027-01-12
+UTR: 642567505310
+
+This is a system generated advice and does not require a signature.

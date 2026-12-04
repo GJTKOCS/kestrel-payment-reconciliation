@@ -1,0 +1,11 @@
+From: Tara <tara@apex.example>
+Date: 2026-12-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2548; amount Rs.70,800.00; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Tara

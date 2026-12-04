@@ -1,0 +1,8 @@
+From: Anita <anita@mahima.example>
+Date: 2027-03-14
+
+Payment for inv 3306 of INR 47,200.00 has been approved and will be released in the coming days.
+
+Regards,
+Anita
+Mahima Ceramics Ltd

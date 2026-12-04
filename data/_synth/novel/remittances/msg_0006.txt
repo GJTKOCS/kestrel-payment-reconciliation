@@ -1,0 +1,10 @@
+From: Rohit <rohit@frontier.example>
+Date: 2027-04-22
+
+Hi team,
+
+Payment for inv 41, amount ₹0.06 lakh, paid on 20 apr. 
+
+Regards,
+Rohit
+Frontier Agro Pvt. Ltd.

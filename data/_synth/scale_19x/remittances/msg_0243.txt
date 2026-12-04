@@ -1,0 +1,12 @@
+From: Ritu <ritu@shakti.example>
+Date: 2027-04-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 649; amount Rs.5,278.39; paid on 01 Apr. 
+
+Kindly confirm receipt.
+
+Regards,
+Ritu
+Shakti Engineering Pvt Ltd

@@ -1,0 +1,10 @@
+From: Kavya <kavya@janak.example>
+Date: 2027-05-15
+
+Hi team,
+
+Payment for inv 630, amount ₹2.50 lakh, paid on 13/05/2027. 
+
+Regards,
+Kavya
+Janak Retail Pvt. Ltd.

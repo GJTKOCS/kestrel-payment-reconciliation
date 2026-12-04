@@ -1,0 +1,8 @@
+From: Tara <tara@varun.example>
+Date: 2026-11-24
+
+Payment for bill no. 3303 of ₹0.71 lakh has been approved and will be released in the coming days.
+
+Regards,
+Tara
+Varun Electronics LLP

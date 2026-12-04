@@ -1,0 +1,11 @@
+From: Vikram <vikram@vistara.example>
+Date: 2027-01-25
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2537; amount ₹59,000.00; paid on 24/01/2027; UTR 642578417140. 
+
+Kindly confirm receipt.
+
+Regards,
+Vikram

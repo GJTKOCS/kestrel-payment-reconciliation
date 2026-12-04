@@ -1,0 +1,10 @@
+From: Divya <divya@orchid.example>
+Date: 2027-03-07
+
+Hi team,
+
+Payment for bill no. 133, amount ₹0.37 lakh, paid on thursday. We have deducted the 1% early-payment discount of Rs.377.07 from the invoice total of INR 37,706.90.
+
+Regards,
+Divya
+Orchid Chemicals Pvt. Ltd.

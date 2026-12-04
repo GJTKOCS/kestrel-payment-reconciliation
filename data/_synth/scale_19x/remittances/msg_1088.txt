@@ -1,0 +1,9 @@
+From: Hari <hari@nilgiri.example>
+Date: 2027-05-25
+
+Hi team,
+
+Payment for inv 2610, amount inr 3,54,000.00, paid on 24/05/2027. 
+
+Regards,
+Hari

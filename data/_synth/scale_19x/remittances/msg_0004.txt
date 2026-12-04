@@ -1,0 +1,10 @@
+From: Vikram <vikram@nilgiri.example>
+Date: 2027-04-08
+
+Hi team,
+
+Payment for #214, amount inr 1,47,500.00, paid on 06 apr. 
+
+Regards,
+Vikram
+Nilgiri Paper LLP

@@ -1,0 +1,11 @@
+From: Rohit <rohit@sterling.example>
+Date: 2027-04-27
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0525; amount ₹0.47 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Rohit

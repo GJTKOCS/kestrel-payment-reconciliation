@@ -1,0 +1,10 @@
+From: Zoya <zoya@nilgiri.example>
+Date: 2027-04-03
+
+Hi team,
+
+Payment for ks-1261, amount inr 47,200.00, paid on 03/04/2027, utr 642540783974. 
+
+Regards,
+Zoya
+Nilgiri Engineering Ltd

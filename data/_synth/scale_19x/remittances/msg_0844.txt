@@ -1,0 +1,12 @@
+From: John <john@nilgiri.example>
+Date: 2027-01-30
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1907, bill no. 1908, bill no. 1909; amount INR 1,66,423.36; paid on 27 Jan; UTR 642564169826. 
+
+Kindly confirm receipt.
+
+Regards,
+John
+Nilgiri Infra Ltd

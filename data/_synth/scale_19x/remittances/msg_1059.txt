@@ -1,0 +1,12 @@
+From: Tara <tara@apex.example>
+Date: 2027-02-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2553; amount Rs.70,800.00; paid on 28/02/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Tara
+Apex Textiles Ltd

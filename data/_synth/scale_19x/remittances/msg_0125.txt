@@ -1,0 +1,12 @@
+From: Anita <anita@kiran.example>
+Date: 2026-12-26
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 444; amount Rs.33,042.01; paid on 25/12/2026. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Kiran Logistics Pvt Ltd

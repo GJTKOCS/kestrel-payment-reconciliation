@@ -1,0 +1,10 @@
+From: John <john@ember.example>
+Date: 2027-02-25
+
+Hi team,
+
+Payment for bill no. 373, amount rs.48,575.00, paid on 23 feb, utr 642599510658. 
+
+Regards,
+John
+Ember Ceramics Inc

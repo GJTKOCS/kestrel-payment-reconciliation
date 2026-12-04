@@ -1,0 +1,9 @@
+From: Deepak <deepak@dhruv.example>
+Date: 2027-03-20
+
+Hi team,
+
+Payment for ks/27-28/2196, bill no. 2197, bill no. 2198, amount ₹1,83,112.40, paid on 19/03/2027, utr 642568475882. 
+
+Regards,
+Deepak

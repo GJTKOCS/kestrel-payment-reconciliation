@@ -1,0 +1,10 @@
+From: Lukas <lukas@oasis.example>
+Date: 2026-12-24
+
+Hi team,
+
+Payment for the december warehousing invoice for vapi, amount rs.5,894.10, paid on 22/12/2026, utr 642506802637. 
+
+Regards,
+Lukas
+Oasis Exports Pvt. Ltd.

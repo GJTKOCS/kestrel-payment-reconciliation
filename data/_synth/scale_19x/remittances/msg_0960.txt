@@ -1,0 +1,11 @@
+From: John <john@bharat.example>
+Date: 2027-03-01
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for inv 2401; amount ₹1,42,400.00; paid on 01/03/2027; UTR 642571361047. This is part 1 of 2, balance to follow.
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+John

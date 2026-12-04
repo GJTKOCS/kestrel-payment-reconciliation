@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@cobalt.example>
+Date: 2027-01-31
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 125; amount Rs.1,17,600.00; paid on Thursday. Final part, invoice now fully settled.
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil
+Cobalt Motors LLP

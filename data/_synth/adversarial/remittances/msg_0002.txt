@@ -1,0 +1,12 @@
+From: Sanjay <sanjay@amber.example>
+Date: 2027-05-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 57; amount INR 80,800.50; paid on 06/05/2027; UTR 642535839672. 
+
+Kindly confirm receipt.
+
+Regards,
+Sanjay
+Amber Logistics Private Limited

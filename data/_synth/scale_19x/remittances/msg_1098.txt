@@ -1,0 +1,12 @@
+From: Anita <anita@indigo.example>
+Date: 2027-05-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2620; amount ₹21,240.00; paid on 11 May. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Indigo Ceramics Pvt Ltd

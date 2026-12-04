@@ -1,0 +1,9 @@
+From: Vikram <vikram@frontier.example>
+Date: 2027-04-27
+
+Hi team,
+
+Payment for inv 1511, amount rs.1,06,200.00, paid on 27/04/2027. 
+
+Regards,
+Vikram

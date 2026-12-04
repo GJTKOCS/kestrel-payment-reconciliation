@@ -1,0 +1,12 @@
+From: Isha <isha@tejas.example>
+Date: 2027-01-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1255; amount INR 2,50,198.35; paid yesterday; UTR 642540394792. 
+
+Kindly confirm receipt.
+
+Regards,
+Isha
+Tejas Hospitality Ltd

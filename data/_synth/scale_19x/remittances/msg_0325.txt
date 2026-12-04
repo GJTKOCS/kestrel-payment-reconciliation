@@ -1,0 +1,12 @@
+From: Omar <omar@utkarsh.example>
+Date: 2027-04-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 809; amount ₹1,10,140.02; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Omar
+Utkarsh Electronics LLP

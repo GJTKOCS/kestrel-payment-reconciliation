@@ -1,0 +1,10 @@
+From: Deepak <deepak@saraswati.example>
+Date: 2027-03-15
+
+Hi team,
+
+Payment for inv 2547, amount inr 70,800.00, paid on 15/03/2027. 
+
+Regards,
+Deepak
+Saraswati Agro Private Limited

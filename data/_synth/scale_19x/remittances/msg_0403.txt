@@ -1,0 +1,12 @@
+From: Neha <neha@bharat.example>
+Date: 2026-12-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 961; amount ₹0.89 lakh; paid on 10 Dec; UTR 642526844692. 
+
+Kindly confirm receipt.
+
+Regards,
+Neha
+Bharat Software LLP

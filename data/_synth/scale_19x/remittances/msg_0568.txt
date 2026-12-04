@@ -1,0 +1,12 @@
+From: Grace <grace@cedar.example>
+Date: 2027-03-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1258; amount ₹1.89 lakh; paid on 05/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Cedar Steel LLP

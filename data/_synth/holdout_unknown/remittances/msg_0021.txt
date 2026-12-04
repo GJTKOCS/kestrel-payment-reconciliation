@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@cobalt.example>
+Date: 2027-01-22
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 125; amount INR 88,900.00; paid on 20 Jan; UTR 642577235252. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil
+Cobalt Motors LLP

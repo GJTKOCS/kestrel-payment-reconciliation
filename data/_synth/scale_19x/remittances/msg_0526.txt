@@ -1,0 +1,12 @@
+From: Neha <neha@agni.example>
+Date: 2026-12-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1183; amount Rs.41,270.50; paid on 22/12/2026. 
+
+Kindly confirm receipt.
+
+Regards,
+Neha
+Agni Chemicals LLP

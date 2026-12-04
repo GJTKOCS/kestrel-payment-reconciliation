@@ -1,0 +1,15 @@
+PAYMENT ADVICE
+Harmony Electronics Pvt Ltd
+Advice No: PA/23906    Date: 2026-12-31
+To: Kestrel Supplies Pvt Ltd - Accounts Receivable
+
+Sr  Particulars
+----------------------------------------
+1.  inv 2415
+----------------------------------------
+Total amount paid: INR 31,500.00
+Value date: 2026-12-31
+UTR: 642572511780
+
+This is a system generated advice and does not require a signature.
+Note: This is part 1 of 2, balance to follow.

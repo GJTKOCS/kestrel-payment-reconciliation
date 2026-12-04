@@ -1,0 +1,12 @@
+From: Isha <isha@kesari.example>
+Date: 2027-03-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 790; amount Rs.80,800.50; paid on 22/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Isha
+Kesari Electronics LLP

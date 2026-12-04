@@ -1,0 +1,12 @@
+From: Anita <anita@sapphire.example>
+Date: 2027-01-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2220, #2221, bill no. 2222; amount INR 6,15,797.75; paid on 16/01/2027; UTR 642568709230. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Sapphire Textiles Ltd

@@ -1,0 +1,10 @@
+From: Neha <neha@frontier.example>
+Date: 2027-01-20
+
+Hi team,
+
+Payment for bill no. 836, amount rs.19,392.12, paid yesterday, utr 642521084956. 
+
+Regards,
+Neha
+Frontier Paper Pvt. Ltd.

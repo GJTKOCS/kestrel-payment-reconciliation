@@ -1,0 +1,10 @@
+From: Kavya <kavya@trident.example>
+Date: 2027-05-03
+
+Hi team,
+
+Payment for inv 1382, amount ₹0.48 lakh, paid today. 
+
+Regards,
+Kavya
+Trident Motors Pvt. Ltd.

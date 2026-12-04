@@ -1,0 +1,10 @@
+From: Rahul <rahul@kesari.example>
+Date: 2027-05-09
+
+Hi team,
+
+Payment for bill no. 633, amount ₹0.73 lakh, paid on 09 may. 
+
+Regards,
+Rahul
+Kesari Chemicals Ltd

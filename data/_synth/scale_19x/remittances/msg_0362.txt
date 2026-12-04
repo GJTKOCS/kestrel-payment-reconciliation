@@ -1,0 +1,10 @@
+From: Lukas <lukas@lumina.example>
+Date: 2027-02-21
+
+Hi team,
+
+Payment for inv 872, amount inr 5,900.00, paid on friday. 
+
+Regards,
+Lukas
+Lumina Polymers Pvt. Ltd.

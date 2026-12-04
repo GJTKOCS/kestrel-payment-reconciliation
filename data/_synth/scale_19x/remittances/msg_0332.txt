@@ -1,0 +1,11 @@
+From: Manoj <manoj@tulsi.example>
+Date: 2027-05-01
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #824; amount INR 53,100.00; paid on 01 May; UTR 642520374151. 
+
+Kindly confirm receipt.
+
+Regards,
+Manoj

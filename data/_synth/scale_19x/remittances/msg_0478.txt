@@ -1,0 +1,11 @@
+From: Isha <isha@vistara.example>
+Date: 2027-02-21
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for inv 1100; amount INR 88,500.00; paid yesterday. 
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+Isha

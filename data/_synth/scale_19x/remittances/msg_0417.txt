@@ -1,0 +1,12 @@
+From: Karan <karan@saraswati.example>
+Date: 2027-02-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #983; amount ₹2.99 lakh; paid on 11/02/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Karan
+Saraswati Ceramics GmbH

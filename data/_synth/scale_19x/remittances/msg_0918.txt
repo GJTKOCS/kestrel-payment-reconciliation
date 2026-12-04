@@ -1,0 +1,12 @@
+From: Arjun <arjun@ember.example>
+Date: 2027-04-16
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2199, bill no. 2200, #2201, KS/27-28/2202; amount INR 1,93,065.94; paid on 15/04/2027; UTR 642568524541. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Ember Healthcare Pvt. Ltd.

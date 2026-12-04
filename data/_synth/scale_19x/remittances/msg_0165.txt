@@ -1,0 +1,12 @@
+From: Rohit <rohit@utkarsh.example>
+Date: 2027-02-16
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #517; amount INR 3,53,988.20; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Rohit
+Utkarsh Hospitality Private Limited

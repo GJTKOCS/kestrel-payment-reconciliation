@@ -1,0 +1,12 @@
+From: Karan <karan@kesari.example>
+Date: 2027-04-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1850, #1851, #1852; amount Rs.2,07,466.42; paid yesterday; UTR 642563397164. 
+
+Kindly confirm receipt.
+
+Regards,
+Karan
+Kesari Textiles Pvt Ltd

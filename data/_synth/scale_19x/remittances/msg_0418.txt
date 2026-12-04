@@ -1,0 +1,12 @@
+From: Ritu <ritu@beacon.example>
+Date: 2027-05-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 986; amount ₹0.89 lakh; paid on 10 May; UTR 642527809762. 
+
+Kindly confirm receipt.
+
+Regards,
+Ritu
+Beacon Motors Ltd

@@ -1,0 +1,11 @@
+From: Rahul <rahul@frontier.example>
+Date: 2027-03-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-2642; amount Rs.50,043.21; paid on 20 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul

@@ -1,0 +1,12 @@
+From: Lukas <lukas@janak.example>
+Date: 2027-02-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1042; amount ₹86,594.99; paid on Sunday. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Janak Chemicals LLP

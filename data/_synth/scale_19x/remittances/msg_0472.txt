@@ -1,0 +1,9 @@
+From: Neha <neha@bharat.example>
+Date: 2027-03-30
+
+Hi team,
+
+Payment for ks/27-28/1093, amount inr 3,05,944.50, paid today. 
+
+Regards,
+Neha

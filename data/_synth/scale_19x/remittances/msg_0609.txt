@@ -1,0 +1,10 @@
+From: Nikhil <nikhil@indigo.example>
+Date: 2027-01-25
+
+Hi team,
+
+Payment for bill no. 1339, amount ₹1,06,200.00, paid on 23/01/2027. 
+
+Regards,
+Nikhil
+Indigo Agro LLP

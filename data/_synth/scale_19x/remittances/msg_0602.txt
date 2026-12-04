@@ -1,0 +1,12 @@
+From: Omar <omar@ember.example>
+Date: 2026-12-25
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for bill no. 1322; amount ₹1,45,142.61; paid today. 
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+Omar
+Ember Logistics Pvt Ltd

@@ -1,0 +1,9 @@
+From: Ritu <ritu@zephyr.example>
+Date: 2027-05-08
+
+Hi team,
+
+Payment for #144, amount rs.22,028.00, paid on 07 may. 
+
+Regards,
+Ritu

@@ -1,0 +1,12 @@
+From: Deepak <deepak@golden.example>
+Date: 2027-02-06
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2422; amount ₹0.37 lakh; paid on 05/02/2027; UTR 642573325606. Final part, invoice now fully settled.
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Golden Motors Ltd

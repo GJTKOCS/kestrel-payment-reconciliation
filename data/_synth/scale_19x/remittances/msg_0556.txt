@@ -1,0 +1,12 @@
+From: Deepak <deepak@ganga.example>
+Date: 2026-12-18
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for inv 1236; amount INR 26,550.00; paid on 17 Dec; UTR 642539543710. 
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+Deepak
+Ganga Engineering Ltd

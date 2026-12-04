@@ -1,0 +1,12 @@
+From: Pooja <pooja@prism.example>
+Date: 2027-04-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1804, bill no. 1805, KS/27-28/1806, bill no. 1807; amount Rs.3,20,262.03; paid on 22/04/2027; UTR 642562551918. 
+
+Kindly confirm receipt.
+
+Regards,
+Pooja
+Prism Steel Pvt. Ltd.

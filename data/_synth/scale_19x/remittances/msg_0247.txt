@@ -1,0 +1,10 @@
+From: Karan <karan@lakshya.example>
+Date: 2027-03-03
+
+Hi team,
+
+Payment for inv 663, amount rs.3,54,000.00, paid yesterday, utr 642512554888. 
+
+Regards,
+Karan
+Lakshya Logistics Private Limited

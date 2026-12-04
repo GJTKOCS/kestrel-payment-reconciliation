@@ -1,0 +1,10 @@
+From: John <john@harmony.example>
+Date: 2027-01-29
+
+Hi team,
+
+Payment for ks-2291, bill no. 2292, amount ₹3,16,535.00, paid on 26 jan, utr 642569596187. 
+
+Regards,
+John
+Harmony Motors Pvt Ltd

@@ -1,0 +1,12 @@
+From: John <john@mangal.example>
+Date: 2026-12-10
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0168; amount INR 2,95,000.00; paid on 09 Dec. 
+
+Kindly confirm receipt.
+
+Regards,
+John
+Mangal Steel Ltd

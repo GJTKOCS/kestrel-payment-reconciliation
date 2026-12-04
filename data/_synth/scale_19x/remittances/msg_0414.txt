@@ -1,0 +1,12 @@
+From: Rahul <rahul@cobalt.example>
+Date: 2026-12-21
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 979; amount Rs.21,240.00; paid yesterday; UTR 642527591663. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Cobalt Healthcare Ltd

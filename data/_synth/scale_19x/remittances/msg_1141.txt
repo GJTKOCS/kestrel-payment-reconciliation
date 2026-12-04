@@ -1,0 +1,9 @@
+From: Hari <hari@nilgiri.example>
+Date: 2027-04-10
+
+Hi team,
+
+Payment for bill no. 2663, amount ₹2,06,500.00, paid on 09/04/2027. 
+
+Regards,
+Hari

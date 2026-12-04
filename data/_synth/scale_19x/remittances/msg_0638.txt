@@ -1,0 +1,10 @@
+From: John <john@everest.example>
+Date: 2027-01-13
+
+Hi team,
+
+Payment for inv 1397, amount ₹21,240.00, paid on monday, utr 642547095325. 
+
+Regards,
+John
+Everest Motors Pvt Ltd

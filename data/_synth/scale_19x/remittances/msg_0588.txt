@@ -1,0 +1,12 @@
+From: Sneha <sneha@dhruv.example>
+Date: 2027-01-05
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-1295; amount INR 33,042.01; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Sneha
+Dhruv Engineering Private Limited

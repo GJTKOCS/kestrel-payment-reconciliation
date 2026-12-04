@@ -1,0 +1,10 @@
+From: Deepak <deepak@golden.example>
+Date: 2027-01-09
+
+Hi team,
+
+Payment for bill no. 2432, amount ₹0.05 lakh, paid on wednesday, utr 642574232882. Final part, invoice now fully settled.
+
+Regards,
+Deepak
+Golden Motors Ltd

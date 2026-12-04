@@ -1,0 +1,10 @@
+From: Karan <karan@saraswati.example>
+Date: 2026-12-08
+
+Hi team,
+
+Payment for bill no. 1084, amount ₹0.01 lakh, paid on 08 dec. 
+
+Regards,
+Karan
+Saraswati Ceramics GmbH

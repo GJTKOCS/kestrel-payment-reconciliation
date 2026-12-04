@@ -1,0 +1,11 @@
+From: Amit <amit@chandra.example>
+Date: 2027-03-10
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2529; amount ₹0.89 lakh; paid on Sunday; UTR 642578100359. 
+
+Kindly confirm receipt.
+
+Regards,
+Amit

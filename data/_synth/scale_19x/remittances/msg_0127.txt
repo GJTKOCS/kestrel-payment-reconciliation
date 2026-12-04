@@ -1,0 +1,12 @@
+From: Kavya <kavya@ishan.example>
+Date: 2027-03-25
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #449; amount Rs.55,070.01; paid on 24/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Ishan Engineering Ltd

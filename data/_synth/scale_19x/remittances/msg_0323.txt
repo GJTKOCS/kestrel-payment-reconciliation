@@ -1,0 +1,11 @@
+From: John <john@bharat.example>
+Date: 2027-04-29
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for the February it support invoice for Kolkata; amount INR 21,240.00; paid on 29/04/2027; UTR 642519544599. 
+
+Kindly confirm receipt.
+
+Regards,
+John

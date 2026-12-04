@@ -1,0 +1,14 @@
+PAYMENT ADVICE
+Dynamo Engineering Ltd
+Advice No: PA/17186    Date: 2027-04-04
+To: Kestrel Supplies Pvt Ltd - Accounts Receivable
+
+Sr  Particulars
+----------------------------------------
+1.  KS-2511
+----------------------------------------
+Total amount paid: ₹0.59 lakh
+Value date: 2027-04-01
+UTR: 642577339581
+
+This is a system generated advice and does not require a signature.

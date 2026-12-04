@@ -1,0 +1,12 @@
+From: Hari <hari@zephyr.example>
+Date: 2027-03-31
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1941, KS/27-28/1942, bill no. 1943; amount INR 3,73,888.55; paid on 28/03/2027; UTR 642564658813. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Zephyr Engineering Pvt. Ltd.

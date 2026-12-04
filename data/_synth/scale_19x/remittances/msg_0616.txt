@@ -1,0 +1,12 @@
+From: Arjun <arjun@kesari.example>
+Date: 2027-02-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1352; amount INR 55,219.13; paid on 04 Feb; UTR 642544668300. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Kesari Foods SAS

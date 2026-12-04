@@ -1,0 +1,12 @@
+From: Asha <asha@cobalt.example>
+Date: 2027-04-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 952; amount ₹0.19 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Asha
+Cobalt Software Ltd

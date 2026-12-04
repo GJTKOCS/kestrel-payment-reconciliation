@@ -1,0 +1,12 @@
+From: Arjun <arjun@sterling.example>
+Date: 2027-02-17
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2604; amount Rs.5,841.00; paid on 16/02/2027; UTR 642580846544. We have deducted the 1% early-payment discount of Rs.59.00 from the invoice total of INR 5,900.00.
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Sterling Pharma Pvt Ltd

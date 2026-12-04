@@ -1,0 +1,9 @@
+From: Rohit <rohit@sagar.example>
+Date: 2027-03-15
+
+Hi team,
+
+Payment for bill no. 2558, amount ₹0.89 lakh, paid on saturday, utr 642579118969. 
+
+Regards,
+Rohit

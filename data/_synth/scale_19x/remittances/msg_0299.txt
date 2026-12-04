@@ -1,0 +1,10 @@
+From: Amit <amit@tulsi.example>
+Date: 2027-03-13
+
+Hi team,
+
+Payment for #764, amount inr 21,240.00, paid today, utr 642517456863. 
+
+Regards,
+Amit
+Tulsi Paper Private Limited

@@ -1,0 +1,10 @@
+From: Hari <hari@nilgiri.example>
+Date: 2027-04-13
+
+Hi team,
+
+Payment for bill no. 2232, ks/27-28/2233, ks/27-28/2234, amount rs.4,04,869.80, paid today, utr 642568889451. 
+
+Regards,
+Hari
+Nilgiri Engineering Pvt Ltd

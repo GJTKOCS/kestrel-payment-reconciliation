@@ -1,0 +1,12 @@
+From: Rohit <rohit@frontier.example>
+Date: 2026-12-30
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 159; amount INR 2,69,335.00; paid on 29 Dec. 
+
+Kindly confirm receipt.
+
+Regards,
+Rohit
+Frontier Agro Pvt. Ltd.

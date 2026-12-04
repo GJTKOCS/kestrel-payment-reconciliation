@@ -1,0 +1,12 @@
+From: Farhan <farhan@frontier.example>
+Date: 2027-02-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0247; amount INR 12,868.25; paid on 11/02/2027; UTR 642593752906. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Frontier Agro Pvt. Ltd.

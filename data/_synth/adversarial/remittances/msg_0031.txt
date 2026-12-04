@@ -1,0 +1,9 @@
+From: Pooja <pooja@kesari.example>
+Date: 2027-04-01
+
+Hi team,
+
+Payment for #128, amount ₹1.09 lakh, paid on 30 mar, utr 642538280973. We have deducted the 1% early-payment discount of Rs.1,101.40 from the invoice total of INR 1,10,140.02.
+
+Regards,
+Pooja

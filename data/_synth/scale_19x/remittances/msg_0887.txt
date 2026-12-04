@@ -1,0 +1,10 @@
+From: Divya <divya@nova.example>
+Date: 2027-03-09
+
+Hi team,
+
+Payment for inv 2069, inv 2070, inv 2071, #2072, amount ₹2.41 lakh, paid on saturday, utr 642566574754. 
+
+Regards,
+Divya
+Nova Logistics LLP

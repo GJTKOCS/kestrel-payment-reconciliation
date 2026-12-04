@@ -1,0 +1,10 @@
+From: John <john@nilgiri.example>
+Date: 2027-02-08
+
+Hi team,
+
+Payment for ks-2133, inv 2134, inv 2135, amount inr 2,58,912.65, paid on 07 feb, utr 642567435239. 
+
+Regards,
+John
+Nilgiri Infra Ltd

@@ -1,0 +1,12 @@
+From: Rahul <rahul@chandra.example>
+Date: 2027-04-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2647; amount ₹64,341.27; paid on 10 Apr. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Chandra Exports Pvt. Ltd.

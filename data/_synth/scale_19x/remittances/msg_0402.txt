@@ -1,0 +1,12 @@
+From: Lukas <lukas@dynamo.example>
+Date: 2027-05-14
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #960; amount Rs.64,341.27; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Dynamo Textiles Private Limited

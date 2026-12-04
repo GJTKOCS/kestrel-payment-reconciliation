@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@golden.example>
+Date: 2027-05-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 501; amount INR 2,06,500.00; paid on 28/05/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil
+Golden Agro LLP

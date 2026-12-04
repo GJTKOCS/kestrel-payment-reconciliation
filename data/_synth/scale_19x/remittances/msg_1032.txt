@@ -1,0 +1,10 @@
+From: Manoj <manoj@cedar.example>
+Date: 2027-03-07
+
+Hi team,
+
+Payment for inv 2450, amount rs.70,800.00, paid on 05/03/2027, utr 642575285272. 
+
+Regards,
+Manoj
+Cedar Healthcare Ltd

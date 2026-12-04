@@ -1,0 +1,10 @@
+From: Kavya <kavya@willow.example>
+Date: 2027-03-18
+
+Hi team,
+
+Payment for bill no. 765, amount ₹1.10 lakh, paid on 18 mar. 
+
+Regards,
+Kavya
+Willow Packaging Ltd

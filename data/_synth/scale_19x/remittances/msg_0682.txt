@@ -1,0 +1,12 @@
+From: Anita <anita@crescent.example>
+Date: 2027-01-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1484; amount ₹42,832.23; paid on 09 Jan. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Crescent Hospitality Pvt Ltd

@@ -1,0 +1,10 @@
+From: Zoya <zoya@oasis.example>
+Date: 2027-01-26
+
+Hi team,
+
+Payment for ks-1981, inv 1982, bill no. 1983, amount ₹4,74,610.75, paid on 25 jan, utr 642565240972. 
+
+Regards,
+Zoya
+Oasis Ceramics Private Limited

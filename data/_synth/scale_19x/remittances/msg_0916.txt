@@ -1,0 +1,12 @@
+From: Karan <karan@kesari.example>
+Date: 2027-02-05
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2192, inv 2193, KS-2194, inv 2195; amount Rs.4,19,898.16; paid on 04 Feb; UTR 642568401136. 
+
+Kindly confirm receipt.
+
+Regards,
+Karan
+Kesari Textiles Pvt Ltd

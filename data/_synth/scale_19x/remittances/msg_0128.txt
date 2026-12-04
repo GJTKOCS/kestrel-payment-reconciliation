@@ -1,0 +1,9 @@
+From: Tara <tara@ishan.example>
+Date: 2027-01-10
+
+Hi team,
+
+Payment for ks/27-28/0450, amount inr 218.12, paid on 10/01/2027. 
+
+Regards,
+Tara

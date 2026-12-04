@@ -1,0 +1,10 @@
+From: Anita <anita@trident.example>
+Date: 2027-04-13
+
+Hi team,
+
+Payment for inv 2622, amount rs.9,696.06, paid on 11 apr. 
+
+Regards,
+Anita
+Trident Engineering LLP

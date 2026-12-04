@@ -1,0 +1,12 @@
+From: Hari <hari@nilgiri.example>
+Date: 2027-05-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #458; amount ₹0.10 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Nilgiri Engineering Pvt Ltd

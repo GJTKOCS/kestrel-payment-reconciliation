@@ -1,0 +1,12 @@
+From: Rohit <rohit@meridian.example>
+Date: 2027-02-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 61, bill no. 62; amount Rs.2,59,600.00; paid yesterday; UTR 642559463786. 
+
+Kindly confirm receipt.
+
+Regards,
+Rohit
+Meridian Healthcare LLP

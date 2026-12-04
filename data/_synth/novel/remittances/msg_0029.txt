@@ -1,0 +1,10 @@
+From: Grace <grace@dhruv.example>
+Date: 2026-12-25
+
+Hi team,
+
+Payment for ks-0094, amount inr 42,403.91, paid on 25 dec. We have deducted the 1% early-payment discount of Rs.428.32 from the invoice total of INR 42,832.23.
+
+Regards,
+Grace
+Dhruv Pharma Pvt Ltd

@@ -1,0 +1,12 @@
+From: Kavya <kavya@janak.example>
+Date: 2027-01-25
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2619; amount ₹1.06 lakh; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Janak Retail Pvt. Ltd.

@@ -1,0 +1,10 @@
+From: Deepak <deepak@zephyr.example>
+Date: 2026-12-14
+
+Hi team,
+
+Payment for bill no. 888, amount ₹37,706.90, paid on saturday, utr 642523415984. 
+
+Regards,
+Deepak
+Zephyr Foods Ltd

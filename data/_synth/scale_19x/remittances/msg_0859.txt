@@ -1,0 +1,10 @@
+From: John <john@nilgiri.example>
+Date: 2027-01-30
+
+Hi team,
+
+Payment for ks-1956, #1957, ks/27-28/1958, bill no. 1959, amount rs.3,60,962.00, paid on 30 jan, utr 642564919077. 
+
+Regards,
+John
+Nilgiri Infra Ltd

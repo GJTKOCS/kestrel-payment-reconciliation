@@ -1,0 +1,10 @@
+From: Arjun <arjun@ivory.example>
+Date: 2027-03-26
+
+Hi team,
+
+Payment for inv 57, amount ₹0.11 lakh, paid on 26/03/2027. 
+
+Regards,
+Arjun
+Ivory Hospitality LLP

@@ -1,0 +1,12 @@
+From: Vikram <vikram@sagar.example>
+Date: 2027-01-15
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 130; amount ₹1,52,972.25; paid on 15/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Vikram
+Sagar Pharma LLP

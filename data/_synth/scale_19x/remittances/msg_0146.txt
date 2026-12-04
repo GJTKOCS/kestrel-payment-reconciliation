@@ -1,0 +1,12 @@
+From: Deepak <deepak@kiran.example>
+Date: 2027-01-16
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 481; amount ₹0.71 lakh; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Kiran Ceramics Private Limited

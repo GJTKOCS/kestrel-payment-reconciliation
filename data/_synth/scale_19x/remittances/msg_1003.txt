@@ -1,0 +1,12 @@
+From: Kavya <kavya@fortune.example>
+Date: 2027-03-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-2426; amount Rs.46,200.00; paid on 24/03/2027; UTR 642573655146. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Fortune Agro Private Limited

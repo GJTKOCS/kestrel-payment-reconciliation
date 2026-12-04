@@ -1,0 +1,10 @@
+From: Tara <tara@varun.example>
+Date: 2027-02-21
+
+Hi team,
+
+Payment for ks-0345, amount ₹2.14 lakh, paid today. 
+
+Regards,
+Tara
+Varun Electronics LLP

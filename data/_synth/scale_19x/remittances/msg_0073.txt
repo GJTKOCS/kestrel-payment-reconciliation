@@ -1,0 +1,9 @@
+From: Tara <tara@crescent.example>
+Date: 2027-02-22
+
+Hi team,
+
+Payment for inv 350, amount ₹1,78,725.75, paid on 21/02/2027, utr 642598431739. 
+
+Regards,
+Tara

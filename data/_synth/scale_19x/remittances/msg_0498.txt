@@ -1,0 +1,12 @@
+From: Divya <divya@nova.example>
+Date: 2027-05-05
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1141; amount INR 19,392.12; paid on 05 May. 
+
+Kindly confirm receipt.
+
+Regards,
+Divya
+Nova Logistics LLP

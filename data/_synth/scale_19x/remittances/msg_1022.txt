@@ -1,0 +1,12 @@
+From: Pooja <pooja@mahima.example>
+Date: 2027-01-09
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2437; amount INR 10,900.00; paid yesterday; UTR 642574696326. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Pooja
+Mahima Foods Private Limited

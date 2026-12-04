@@ -1,0 +1,10 @@
+From: Kavya <kavya@willow.example>
+Date: 2027-02-02
+
+Hi team,
+
+Payment for inv 442, amount rs.38,604.76, paid on 02 feb, utr 642502688730. 
+
+Regards,
+Kavya
+Willow Packaging Ltd

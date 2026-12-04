@@ -1,0 +1,12 @@
+From: Hari <hari@shakti.example>
+Date: 2026-12-10
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 729; amount Rs.14,160.00; paid on 10/12/2026. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Shakti Electronics Pvt. Ltd.

@@ -1,0 +1,12 @@
+From: Anita <anita@everest.example>
+Date: 2027-05-18
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0134; amount ₹1,29,600.00; paid on 18/05/2027; UTR 642560748599. Paid after deducting 10% TDS on the taxable value.
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Everest Software Pvt. Ltd.

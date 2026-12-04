@@ -1,0 +1,12 @@
+From: Sanjay <sanjay@kiran.example>
+Date: 2027-01-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0605; amount ₹0.41 lakh; paid on 19/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Sanjay
+Kiran Healthcare Pvt Ltd

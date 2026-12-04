@@ -1,0 +1,9 @@
+From: Manoj <manoj@fortune.example>
+Date: 2027-01-14
+
+Hi team,
+
+Payment for bill no. 2602, amount ₹0.11 lakh, paid on 13 jan, utr 642580796556. We have deducted the 1% early-payment discount of Rs.110.14 from the invoice total of INR 11,014.00.
+
+Regards,
+Manoj

@@ -1,0 +1,12 @@
+From: Amit <amit@vertex.example>
+Date: 2027-02-26
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1724, bill no. 1725, KS/27-28/1726, inv 1727; amount ₹4,05,509.95; paid on 26/02/2027; UTR 642561494641. 
+
+Kindly confirm receipt.
+
+Regards,
+Amit
+Vertex Electronics Pvt Ltd

@@ -1,0 +1,12 @@
+From: Grace <grace@cedar.example>
+Date: 2027-03-02
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2599; amount ₹9,599.10; paid on 27 Feb. We have deducted the 1% early-payment discount of Rs.96.96 from the invoice total of INR 9,696.06.
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Cedar Chemicals Private Limited

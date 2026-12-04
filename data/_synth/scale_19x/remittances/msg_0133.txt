@@ -1,0 +1,9 @@
+From: Rahul <rahul@garuda.example>
+Date: 2027-03-07
+
+Hi team,
+
+Payment for ks/27-28/0459, amount ₹0.11 lakh, paid on 06/03/2027, utr 642503514953. 
+
+Regards,
+Rahul

@@ -1,0 +1,10 @@
+From: Manoj <manoj@prism.example>
+Date: 2027-02-17
+
+Hi team,
+
+Payment for inv 1715, amount rs.46,103.96, paid yesterday. 
+
+Regards,
+Manoj
+Prism Retail Ltd

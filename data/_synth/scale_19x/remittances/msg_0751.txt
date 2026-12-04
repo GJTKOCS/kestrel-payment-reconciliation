@@ -1,0 +1,10 @@
+From: John <john@ember.example>
+Date: 2027-04-06
+
+Hi team,
+
+Payment for ks-1623, amount inr 118.98, paid on 06 apr, utr 642557030839. 
+
+Regards,
+John
+Ember Ceramics Inc

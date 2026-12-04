@@ -1,0 +1,12 @@
+From: Ritu <ritu@beacon.example>
+Date: 2026-11-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #977; amount INR 10,620.00; paid on 26 Nov; UTR 642527549789. 
+
+Kindly confirm receipt.
+
+Regards,
+Ritu
+Beacon Motors Ltd

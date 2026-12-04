@@ -1,0 +1,29 @@
+customer_id,legal_name,known_aliases,notes
+C001,Saraswati Paper LLP,SARASWATI PAPER; SARASWATI PAPER,
+C002,Chandra Pharma Ltd,,
+C003,Frontier Ceramics Pvt. Ltd.,,
+C004,Mangal Ceramics Ltd,MANGAL CERAMICS,
+C005,Lakshya Agro Ltd,LAKSHYA AGRO,
+C006,Garuda Software Pvt. Ltd.,GARUDA SOFTWARE; GARUDA SOFTWA,
+C007,Sterling Logistics Ltd,STERLING LOGISTICS,
+C008,Surya Chemicals Ltd,SURYA CHEMICALS,
+C009,Surya Hospitality Pvt Ltd,SURYA HOSPITALITY; SURYA HOS,
+C010,Shakti Healthcare Pvt. Ltd.,,
+C011,Janak Motors Private Limited,JANAK MOTORS; JANAK MOTOR,
+C012,Cobalt Motors LLP,COBALT MOTORS,
+C013,Vertex Foods LLP,VERTEX FOODS,
+C014,Lumina Textiles Ltd,LUMINA TEXTILES,
+C015,Delta Logistics Pvt Ltd,DELTA LOGISTICS; DELTA LOG,
+C016,Aurora Software Private Limited,AURORA SOFTWARE,
+C017,Jade Healthcare Private Limited,JADE HEALTHCARE,
+C018,Omega Hospitality Ltd,OMEGA HOSPI,
+C019,Riddhi Motors Ltd,RIDDHI MOTORS,
+C020,Pioneer Chemicals Private Limited,,
+C021,Omega Paper Ltd,OMEGA PAPER,Customer trades as 'KidZone70' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C022,Nova Ceramics Corp,NOVA CERAMICS,Invoices raised in USD; customer remits by SWIFT.
+C023,Lakshya Chemicals Pvt Ltd,,"Fortnightly retainer, fixed fee, net 15."
+C024,Sapphire Paper Pvt. Ltd.,SAPPHIRE PAPER,"Fortnightly retainer, fixed fee, net 15."
+C025,Kiran Foods Pvt Ltd,KIRAN FOODS,"Fortnightly retainer, fixed fee, net 15."
+C026,Lumina Logistics LLC,,Invoices raised in USD; customer remits by SWIFT.
+C027,Horizon Agro Corp,HORIZON AGRO,Invoices raised in USD; customer remits by SWIFT.
+C028,Garuda Agro Corp,GARUDA AGRO,Invoices raised in USD; customer remits by SWIFT.

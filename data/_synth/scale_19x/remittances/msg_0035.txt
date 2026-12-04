@@ -1,0 +1,9 @@
+From: Lukas <lukas@janak.example>
+Date: 2027-05-03
+
+Hi team,
+
+Payment for inv 263, amount rs.12,684.01, paid today. 
+
+Regards,
+Lukas

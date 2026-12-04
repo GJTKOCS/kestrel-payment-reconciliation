@@ -1,0 +1,12 @@
+From: Rahul <rahul@indigo.example>
+Date: 2027-02-26
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #751; amount ₹2,95,000.00; paid on 25/02/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Indigo Steel LLP

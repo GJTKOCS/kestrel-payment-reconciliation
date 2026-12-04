@@ -1,0 +1,12 @@
+From: Asha <asha@vertex.example>
+Date: 2027-03-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2468; amount ₹0.89 lakh; paid on 07 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Asha
+Vertex Logistics Ltd

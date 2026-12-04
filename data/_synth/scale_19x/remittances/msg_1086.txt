@@ -1,0 +1,12 @@
+From: Vikram <vikram@fortune.example>
+Date: 2026-11-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-2608; amount INR 47,995.50; paid on 11/11/2026. We have deducted the 1% early-payment discount of Rs.484.80 from the invoice total of INR 48,480.30.
+
+Kindly confirm receipt.
+
+Regards,
+Vikram
+Fortune Agro Ltd

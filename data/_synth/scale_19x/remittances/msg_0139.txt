@@ -1,0 +1,10 @@
+From: Leena <leena@aditya.example>
+Date: 2027-02-16
+
+Hi team,
+
+Payment for bill no. 467, amount inr 48,951.12, paid today. 
+
+Regards,
+Leena
+Aditya Packaging LLP

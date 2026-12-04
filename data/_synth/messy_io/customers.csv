@@ -1,0 +1,33 @@
+﻿customer_id,legal_name,known_aliases,notes
+C001,Orchid Chemicals Pvt. Ltd.,ORCHID CHEMICALS,
+C002, Orchid Paper Private Limited ,ORCHID PAPER; ORCHID PAP,
+C003, Zephyr Textiles Pvt Ltd ,ZEPHYR TEXTILES; ZEPHYR TEXTI,
+C004,Golden Software Pvt Ltd,GOLDEN SOFTWARE; GOLDEN SOFT,
+C005,Tulsi Foods Pvt Ltd,TULSI FOODS | TULSI FOO,
+C006, Lumina Software LLP ,LUMINA SOFTWARE,
+C007, Monarch Healthcare Pvt. Ltd. ,MONARCH HEALTHCARE,
+C008,Kailash Logistics Pvt. Ltd.,,
+C009,Kailash Packaging Private Limited,KAILASH PACKAGING,
+C010, Navkar Textiles LLP ,,
+C011,Yamuna Paper Private Limited,YAMUNA PAPER | YAMUNA PAPER,
+C012,Garuda Retail Pvt. Ltd.,,
+C013,Golden Electronics Ltd,,
+C014,Beacon Steel Pvt Ltd,BEACON STEEL,
+C015,Navkar Retail Pvt Ltd,,
+C016,Kesari Healthcare Ltd,KESARI HEALTHCARE,
+C017,Riddhi Steel Pvt. Ltd.,RIDDHI STEEL,
+C018,Lumina Agro Ltd,LUMINA AGRO,
+C019,Raven Polymers Private Limited,RAVEN POLY,
+C020, Pioneer Steel Private Limited ,PIONEER STEE,
+C021,Beacon Hospitality Pvt Ltd,BEACON HOSPITALITY,
+C022, Dhruv Electronics Pvt Ltd ,DHRUV ELECTRONICS,
+C023,Vistara Logistics Ltd,VISTARA LOGISTICS; VISTARA LOGI,
+C024,Vistara Packaging Pvt. Ltd.,VISTARA PACKAGING | VISTARA PAC,
+C025,Dynamo Chemicals Pvt. Ltd.,,
+C026,Monarch Textiles Pvt Ltd,MONARCH TEXTILES,Customer trades as 'GreenBasket75' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C027,Unity Healthcare Pvt. Ltd.,UNITY HEALTH,Customer trades as 'Decorista' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C028,Golden Foods GmbH,GOLDEN FOODS,Invoices raised in EUR; customer remits by SWIFT.
+C029,Ishan Electronics BV,ISHAN ELECTRONICS | ISHAN ELECT,Invoices raised in EUR; customer remits by SWIFT.
+C030,Raven Infra Ltd,RAVEN INFRA,"Fortnightly retainer, fixed fee, net 15."
+C031,Kesari Engineering Pvt. Ltd.,KESARI ENGINEERING; KESARI ENGIN,"Fortnightly retainer, fixed fee, net 15."
+C032, Navkar Paper Private Limited ,NAVKAR PAPER,"Fortnightly retainer, fixed fee, net 15."

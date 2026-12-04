@@ -1,0 +1,12 @@
+From: Hari <hari@navkar.example>
+Date: 2027-03-18
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2267, bill no. 2268, KS-2269, inv 2270; amount ₹1,82,875.39; paid on Tuesday; UTR 642569225174. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Navkar Paper Pvt Ltd

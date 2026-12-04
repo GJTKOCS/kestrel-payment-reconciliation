@@ -1,0 +1,10 @@
+From: Deepak <deepak@ganga.example>
+Date: 2027-02-11
+
+Hi team,
+
+Payment for #2409, amount inr 16,600.00, paid on 09/02/2027, utr 642572111059. Final part, invoice now fully settled.
+
+Regards,
+Deepak
+Ganga Engineering Ltd

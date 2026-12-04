@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@varun.example>
+Date: 2027-01-13
+
+Please find below payments made:
+| Date | Item | Amount |
+| 2024-05-15 | Licence | $500.00 |
+| 2024-05-22 | Hardware | $1,200.00 |
+Please send a statement.
+
+Regards,
+Nikhil
+Varun Motors Pvt. Ltd.

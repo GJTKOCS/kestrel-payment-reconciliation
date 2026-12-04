@@ -1,0 +1,10 @@
+From: Rahul <rahul@garuda.example>
+Date: 2027-05-03
+
+Hi team,
+
+Payment for bill no. 1287, amount inr 37,706.90, paid on 03/05/2027. 
+
+Regards,
+Rahul
+Garuda Software Pvt. Ltd.

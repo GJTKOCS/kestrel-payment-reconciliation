@@ -1,0 +1,9 @@
+From: Deepak <deepak@sagar.example>
+Date: 2027-02-10
+
+Hi team,
+
+Payment for ks/27-28/0245, amount inr 31,860.00, paid on 10/02/2027. 
+
+Regards,
+Deepak

@@ -1,0 +1,10 @@
+From: Sanjay <sanjay@sterling.example>
+Date: 2027-03-17
+
+Hi team,
+
+Payment for inv 2438, amount ₹1,87,651.50, paid on 17 mar. Final part, invoice now fully settled.
+
+Regards,
+Sanjay
+Sterling Retail Private Limited

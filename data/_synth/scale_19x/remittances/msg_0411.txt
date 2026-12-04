@@ -1,0 +1,12 @@
+From: Kavya <kavya@sterling.example>
+Date: 2027-02-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 975; amount ₹64,640.40; paid on 21 Feb; UTR 642527449795. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Sterling Textiles Pvt. Ltd.

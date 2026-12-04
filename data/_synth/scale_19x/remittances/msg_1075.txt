@@ -1,0 +1,12 @@
+From: Kavya <kavya@nova.example>
+Date: 2027-02-01
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for bill no. 2597; amount INR 40,887.00; paid yesterday; UTR 642580556944. We have deducted the 1% early-payment discount of Rs.413.00 from the invoice total of INR 41,300.00.
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+Kavya
+Nova Engineering Ltd

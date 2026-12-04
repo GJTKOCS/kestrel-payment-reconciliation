@@ -1,0 +1,10 @@
+From: Hari <hari@oasis.example>
+Date: 2027-01-12
+
+Hi team,
+
+Payment for bill no. 46, amount ₹3.54 lakh, paid on 12/01/2027. 
+
+Regards,
+Hari
+Oasis Logistics Private Limited

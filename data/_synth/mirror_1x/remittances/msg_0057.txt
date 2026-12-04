@@ -1,0 +1,10 @@
+From: Grace <grace@indigo.example>
+Date: 2027-02-20
+
+Hi team,
+
+Payment for inv 241, amount rs.2,69,335.00, paid today. 
+
+Regards,
+Grace
+Indigo Chemicals LLP

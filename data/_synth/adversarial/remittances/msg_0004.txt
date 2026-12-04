@@ -1,0 +1,12 @@
+From: Divya <divya@pragati.example>
+Date: 2027-02-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 60; amount ₹0.27 lakh; paid on 07/02/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Divya
+Pragati Agro Private Limited

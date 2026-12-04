@@ -1,0 +1,10 @@
+From: Lukas <lukas@pragati.example>
+Date: 2027-03-26
+
+Hi team,
+
+Payment for bill no. 887, amount inr 14,160.00, paid yesterday. 
+
+Regards,
+Lukas
+Pragati Infra Pvt Ltd

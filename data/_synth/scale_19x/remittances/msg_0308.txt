@@ -1,0 +1,12 @@
+From: Vikram <vikram@garuda.example>
+Date: 2027-02-10
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 778; amount INR 3,54,000.00; paid on 07/02/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Vikram
+Garuda Ceramics Pvt Ltd

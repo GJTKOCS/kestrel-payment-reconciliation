@@ -1,0 +1,12 @@
+From: Deepak <deepak@dhruv.example>
+Date: 2027-02-14
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1007; amount INR 1,06,200.00; paid today; UTR 642528623362. 
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Dhruv Motors Ltd

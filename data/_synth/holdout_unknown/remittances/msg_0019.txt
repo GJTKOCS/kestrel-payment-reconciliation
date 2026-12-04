@@ -1,0 +1,12 @@
+From: Farhan <farhan@lumina.example>
+Date: 2027-04-29
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 114, #115, inv 116; amount INR 2,69,040.00; paid on 26 Apr; UTR 642577048308. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Lumina Textiles Ltd

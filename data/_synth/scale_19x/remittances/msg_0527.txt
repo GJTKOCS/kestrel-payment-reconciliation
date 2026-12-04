@@ -1,0 +1,11 @@
+From: Manoj <manoj@zephyr.example>
+Date: 2027-02-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS/27-28/1184; amount INR 17,138.72; paid on 05 Feb. 
+
+Kindly confirm receipt.
+
+Regards,
+Manoj

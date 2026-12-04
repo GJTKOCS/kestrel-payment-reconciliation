@@ -1,0 +1,12 @@
+From: Anita <anita@everest.example>
+Date: 2027-01-18
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 95; amount ₹1.29 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Everest Software Pvt. Ltd.

@@ -1,0 +1,12 @@
+From: Rahul <rahul@nova.example>
+Date: 2027-03-04
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 978; amount Rs.27,242.64; paid on 04 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Nova Retail LLP

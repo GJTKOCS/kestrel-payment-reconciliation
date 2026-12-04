@@ -1,0 +1,12 @@
+From: Isha <isha@kesari.example>
+Date: 2027-01-02
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for inv 2123, bill no. 2124; amount INR 1,46,096.51; paid on 30 Dec; UTR 642567269368. 
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+Isha
+Kesari Electronics LLP

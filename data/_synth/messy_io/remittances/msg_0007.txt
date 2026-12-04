@@ -1,0 +1,12 @@
+From: Rahul <rahul@riddhi.example>
+Date: 2027-04-01
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #50; amount ₹7,149.03; paid on 01 Apr; UTR 642589988527. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Riddhi Steel Pvt. Ltd.

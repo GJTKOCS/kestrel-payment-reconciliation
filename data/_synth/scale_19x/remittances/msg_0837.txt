@@ -1,0 +1,10 @@
+From: Sneha <sneha@ishan.example>
+Date: 2027-04-12
+
+Hi team,
+
+Payment for bill no. 1862, amount rs.5,75,412.25, paid on 09/04/2027, utr 642563674147. 
+
+Regards,
+Sneha
+Ishan Chemicals Private Limited

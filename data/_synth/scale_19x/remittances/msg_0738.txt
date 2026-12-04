@@ -1,0 +1,10 @@
+From: Nikhil <nikhil@zephyr.example>
+Date: 2027-05-01
+
+Hi team,
+
+Payment for bill no. 1602, amount rs.13,564.76, paid on 28 apr. 
+
+Regards,
+Nikhil
+Zephyr Textiles SAS

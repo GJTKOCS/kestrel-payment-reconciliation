@@ -1,0 +1,12 @@
+From: Manoj <manoj@tulsi.example>
+Date: 2027-04-02
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2593; amount ₹0.11 lakh; paid on 31/03/2027; UTR 642580331255. We have deducted the 1% early-payment discount of Rs.106.20 from the invoice total of INR 10,620.00.
+
+Kindly confirm receipt.
+
+Regards,
+Manoj
+Tulsi Exports Ltd

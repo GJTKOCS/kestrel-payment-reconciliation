@@ -1,0 +1,12 @@
+From: Arjun <arjun@orchid.example>
+Date: 2026-12-10
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 556; amount ₹0.41 lakh; paid on 09 Dec; UTR 642507814671. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Orchid Steel LLP

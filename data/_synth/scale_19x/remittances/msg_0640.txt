@@ -1,0 +1,10 @@
+From: Arjun <arjun@sterling.example>
+Date: 2027-05-09
+
+Hi team,
+
+Payment for ks-1400, amount inr 1,47,500.00, paid on 07/05/2027, utr 642547286434. 
+
+Regards,
+Arjun
+Sterling Ceramics LLP

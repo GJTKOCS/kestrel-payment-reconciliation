@@ -1,0 +1,10 @@
+From: Kavya <kavya@ishan.example>
+Date: 2027-03-26
+
+Hi team,
+
+Payment for ks-2603, amount inr 1,44,550.00, paid on 24/03/2027, utr 642580819816. We have deducted the 2% early-payment discount of Rs.2,950.00 from the invoice total of INR 1,47,500.00.
+
+Regards,
+Kavya
+Ishan Engineering Ltd

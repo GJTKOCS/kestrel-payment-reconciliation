@@ -1,0 +1,12 @@
+From: Zoya <zoya@frontier.example>
+Date: 2027-03-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2598; amount ₹0.55 lakh; paid today. We have deducted the 1% early-payment discount of Rs.550.70 from the invoice total of INR 55,070.01.
+
+Kindly confirm receipt.
+
+Regards,
+Zoya
+Frontier Pharma Pvt Ltd

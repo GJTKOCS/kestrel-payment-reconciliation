@@ -1,0 +1,12 @@
+From: Deepak <deepak@golden.example>
+Date: 2027-01-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0193, inv 194, #195; amount ₹3.63 lakh; paid today; UTR 642582656089. 
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Golden Packaging Pvt. Ltd.

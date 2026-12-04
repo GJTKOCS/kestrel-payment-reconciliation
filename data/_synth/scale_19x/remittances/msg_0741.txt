@@ -1,0 +1,11 @@
+From: Isha <isha@navkar.example>
+Date: 2027-01-30
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1607; amount ₹0.14 lakh; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Isha

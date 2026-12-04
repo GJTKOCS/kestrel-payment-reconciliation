@@ -1,0 +1,12 @@
+From: Deepak <deepak@mahima.example>
+Date: 2027-01-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1569; amount ₹31,860.00; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Mahima Paper Ltd

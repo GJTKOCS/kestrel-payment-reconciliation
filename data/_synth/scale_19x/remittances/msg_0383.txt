@@ -1,0 +1,12 @@
+From: Sanjay <sanjay@vega.example>
+Date: 2027-02-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 924; amount ₹1.06 lakh; paid on 23 Feb; UTR 642525141432. 
+
+Kindly confirm receipt.
+
+Regards,
+Sanjay
+Vega Engineering LLP

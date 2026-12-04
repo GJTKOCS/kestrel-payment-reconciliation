@@ -1,0 +1,12 @@
+From: Kavya <kavya@willow.example>
+Date: 2027-04-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1027; amount ₹1.10 lakh; paid on 09 Apr; UTR 642529712107. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Willow Packaging Ltd

@@ -1,0 +1,9 @@
+From: Farhan <farhan@lumina.example>
+Date: 2027-03-12
+
+Hi team,
+
+Payment for bill no. 95, amount inr 1,52,972.25, paid on wednesday. 
+
+Regards,
+Farhan

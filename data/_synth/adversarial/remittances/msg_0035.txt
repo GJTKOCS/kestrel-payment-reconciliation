@@ -1,0 +1,12 @@
+From: Omar <omar@zephyr.example>
+Date: 2027-04-15
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0132; amount ₹3.54 lakh; paid on 14 Apr. 
+
+Kindly confirm receipt.
+
+Regards,
+Omar
+Zephyr Textiles Pvt. Ltd.

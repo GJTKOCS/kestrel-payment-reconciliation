@@ -1,0 +1,12 @@
+From: Lukas <lukas@meridian.example>
+Date: 2027-01-21
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1167; amount INR 5,386.70; paid on 20 Jan. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Meridian Infra Ltd

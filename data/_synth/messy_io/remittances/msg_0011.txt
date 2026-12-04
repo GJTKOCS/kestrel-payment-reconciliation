@@ -1,0 +1,12 @@
+From: Farhan <farhan@beacon.example>
+Date: 2027-02-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #61; amount ₹1,10,140.02; paid on 03/02/2027; UTR 642590448558. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Beacon Hospitality Pvt Ltd

@@ -1,0 +1,11 @@
+From: Divya <divya@nova.example>
+Date: 2027-01-17
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS/27-28/1136; amount ₹0.53 lakh; paid on 14 Jan. 
+
+Kindly confirm receipt.
+
+Regards,
+Divya

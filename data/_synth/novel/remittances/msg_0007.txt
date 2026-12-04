@@ -1,0 +1,10 @@
+From: Vikram <vikram@amber.example>
+Date: 2027-04-07
+
+Hi team,
+
+Payment for inv 44, amount inr 32,170.63, paid on 07/04/2027. 
+
+Regards,
+Vikram
+Amber Agro LLP

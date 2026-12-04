@@ -1,0 +1,10 @@
+From: Zoya <zoya@harmony.example>
+Date: 2027-01-08
+
+Hi team,
+
+Payment for #215, bill no. 216, amount inr 87,586.68, paid on 08/01/2027. 
+
+Regards,
+Zoya
+Harmony Pharma Pvt. Ltd.

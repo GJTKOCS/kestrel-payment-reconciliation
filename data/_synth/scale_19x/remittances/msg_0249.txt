@@ -1,0 +1,10 @@
+From: Ritu <ritu@amber.example>
+Date: 2027-03-05
+
+Hi team,
+
+Payment for bill no. 667, amount ₹0.06 lakh, paid on 04 mar, utr 642512722222. 
+
+Regards,
+Ritu
+Amber Healthcare Ltd

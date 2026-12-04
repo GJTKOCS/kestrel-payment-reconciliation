@@ -1,0 +1,12 @@
+From: Vikram <vikram@saraswati.example>
+Date: 2027-04-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 799; amount INR 22,028.00; paid yesterday; UTR 642519257496. 
+
+Kindly confirm receipt.
+
+Regards,
+Vikram
+Saraswati Exports LLP

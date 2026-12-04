@@ -1,0 +1,10 @@
+From: Zoya <zoya@nilgiri.example>
+Date: 2027-02-27
+
+Hi team,
+
+Payment for bill no. 2439, amount ₹22,340.02, paid on 26/02/2027, utr 642574847889. Final part, invoice now fully settled.
+
+Regards,
+Zoya
+Nilgiri Engineering Ltd

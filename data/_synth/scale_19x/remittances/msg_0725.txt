@@ -1,0 +1,12 @@
+From: Hari <hari@aditya.example>
+Date: 2027-03-16
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1567; amount INR 3,23,202.00; paid yesterday; UTR 642554506291. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Aditya Steel Pvt. Ltd.

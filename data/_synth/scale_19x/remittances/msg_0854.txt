@@ -1,0 +1,12 @@
+From: Karan <karan@riddhi.example>
+Date: 2027-04-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1937, bill no. 1938, bill no. 1939, bill no. 1940; amount ₹4.12 lakh; paid on 28/04/2027; UTR 642564650919. 
+
+Kindly confirm receipt.
+
+Regards,
+Karan
+Riddhi Healthcare Ltd

@@ -1,0 +1,12 @@
+From: Tara <tara@varun.example>
+Date: 2027-01-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2657; amount Rs.88,500.00; paid on 08 Jan. 
+
+Kindly confirm receipt.
+
+Regards,
+Tara
+Varun Electronics LLP

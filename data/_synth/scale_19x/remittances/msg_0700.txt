@@ -1,0 +1,10 @@
+From: Arjun <arjun@monarch.example>
+Date: 2027-01-03
+
+Hi team,
+
+Payment for #1523, amount inr 31,860.00, paid yesterday. 
+
+Regards,
+Arjun
+Monarch Hospitality Pvt. Ltd.

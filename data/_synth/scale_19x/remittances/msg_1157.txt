@@ -1,0 +1,8 @@
+From: Sneha <sneha@saraswati.example>
+Date: 2027-05-08
+
+Payment for inv 3279 of INR 2,95,000.00 has been approved and will be released in the coming days.
+
+Regards,
+Sneha
+Saraswati Textiles Private Limited

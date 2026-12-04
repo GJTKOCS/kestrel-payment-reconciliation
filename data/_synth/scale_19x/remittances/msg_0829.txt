@@ -1,0 +1,12 @@
+From: John <john@harmony.example>
+Date: 2027-04-22
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1838, bill no. 1839, KS/27-28/1840; amount ₹8.25 lakh; paid on Tuesday; UTR 642563146236. 
+
+Kindly confirm receipt.
+
+Regards,
+John
+Harmony Motors Pvt Ltd

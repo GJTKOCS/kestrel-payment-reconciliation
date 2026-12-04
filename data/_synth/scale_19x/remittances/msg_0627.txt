@@ -1,0 +1,12 @@
+From: Neha <neha@bharat.example>
+Date: 2027-03-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-1377; amount INR 7,149.03; paid on 25 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Neha
+Bharat Software LLP

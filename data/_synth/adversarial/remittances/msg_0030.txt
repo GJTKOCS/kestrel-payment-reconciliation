@@ -1,0 +1,10 @@
+From: Isha <isha@mangal.example>
+Date: 2027-02-21
+
+Hi team,
+
+Payment for inv 127, amount ₹26,984.30, paid on 21 feb, utr 642538258408. We have deducted the 2% early-payment discount of Rs.550.70 from the invoice total of INR 27,535.00.
+
+Regards,
+Isha
+Mangal Packaging Ltd

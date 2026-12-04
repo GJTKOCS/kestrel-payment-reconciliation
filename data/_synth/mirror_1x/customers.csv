@@ -1,0 +1,40 @@
+customer_id,legal_name,known_aliases,notes
+C001,Zephyr Textiles Pvt Ltd,ZEPHYR TEXT,
+C002,Aditya Logistics Pvt. Ltd.,ADITYA LOGISTICS; ADITYA LOGIST,
+C003,Ishan Ceramics Private Limited,,
+C004,Indigo Chemicals LLP,INDIGO CHEMICALS; INDIGO CHEMIC,
+C005,Jade Foods Pvt. Ltd.,JADE FOO,
+C006,Golden Packaging Pvt. Ltd.,,
+C007,Prism Ceramics Private Limited,PRISM CERAMICS; PRISM CER,
+C008,Vistara Steel Private Limited,VISTARA STEEL,
+C009,Zephyr Steel Private Limited,ZEPHYR STEEL,
+C010,Banyan Motors Private Limited,BANYAN MOTORS,
+C011,Prism Steel LLP,PRISM STEEL,
+C012,Cobalt Paper LLP,,
+C013,Omega Electronics Private Limited,,
+C014,Yamuna Healthcare Ltd,YAMUNA HEALTHCARE,
+C015,Dhruv Electronics LLP,DHRUV ELECTRONICS; DHRUV ELEC,
+C016,Sagar Retail LLP,SAGAR RETAIL,
+C017,Omega Packaging Pvt Ltd,,
+C018,Kailash Chemicals Ltd,KAILASH CHEMI,
+C019,Ember Ceramics Pvt Ltd,,
+C020,Varun Exports LLP,,
+C021,Vistara Software Pvt. Ltd.,VISTARA SOFTWARE,
+C022,Mangal Steel Ltd,MANGAL STEEL,
+C023,Vertex Software LLP,VERTEX SOF,
+C024,Varun Electronics Pvt. Ltd.,,
+C025,Varun Motors Pvt Ltd,VARUN MOTORS; VARUN MOTOR,
+C026,Janak Hospitality Ltd,JANAK HOSPITALITY; JANAK HOSPIT,
+C027,Agni Exports LLP,AGNI EXPORTS,
+C028,Mangal Agro Private Limited,MANGAL AGRO,
+C029,Harmony Pharma Pvt. Ltd.,HARMONY PHA,
+C030,Ember Healthcare Ltd,EMBER HEAL,
+C031,Aurora Hospitality LLP,AURORA HOSPIT,Customer trades as 'FreshKart' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C032,Fortune Ceramics Pvt. Ltd.,FORTUNE CERAMICS,Customer trades as 'FreshKart' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C033,Surya Motors Private Limited,,Customer trades as 'DailyDeals22' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C034,Kesari Chemicals Inc,KESARI CHEMICALS,Invoices raised in USD; customer remits by SWIFT.
+C035,Pioneer Engineering Inc,PIONEER ENGINEERING,Invoices raised in USD; customer remits by SWIFT.
+C036,Lakshya Ceramics GmbH,LAKSHYA CERAMICS,Invoices raised in EUR; customer remits by SWIFT.
+C037,Harmony Pharma Private Limited,HARMONY PHARMA; HARMONY PHARM,"Fortnightly retainer, fixed fee, net 15."
+C038,Vistara Logistics Private Limited,VISTARA LOGISTICS,"Fortnightly retainer, fixed fee, net 15."
+C039,Quantum Steel LLP,QUANTUM STEEL; QUANTUM STEE,"Fortnightly retainer, fixed fee, net 15."

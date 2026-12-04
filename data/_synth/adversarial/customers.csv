@@ -1,0 +1,34 @@
+customer_id,legal_name,known_aliases,notes
+C001,Ishan Software Private Limited,,
+C002,Tulsi Electronics Pvt. Ltd.,,
+C003,Mangal Packaging Ltd,,
+C004,Sagar Pharma LLP,SAGAR PHARMA; SAGAR PHARMA,
+C005,Beacon Textiles Pvt. Ltd.,BEACON TEXTILES; BEACON TEXT,
+C006,Everest Textiles Private Limited,,
+C007,Aditya Infra LLP,ADITYA INFRA; ADITYA INFRA,
+C008,Raven Electronics Private Limited,RAVEN ELECTRONICS; RAVEN ELEC,
+C009,Orchid Pharma LLP,ORCHID PHAR,
+C010,Mahima Motors Ltd,MAHIMA MOTORS; MAHIMA MOTO,
+C011,Eastern Packaging Pvt. Ltd.,,
+C012,Aditya Motors LLP,ADITYA MOTORS; ADITYA MOTO,
+C013,Saraswati Exports Pvt. Ltd.,SARASWATI EXPORTS; SARASWATI EXPORT,
+C014,Ganga Textiles LLP,GANGA TEXT,
+C015,Amber Logistics Private Limited,,
+C016,Janak Logistics Ltd,,
+C017,Sapphire Polymers Private Limited,SAPPHIRE POLYMERS,
+C018,Oasis Motors Pvt. Ltd.,OASIS MOTORS,
+C019,Pragati Agro Private Limited,PRAGATI AGRO; PRAGATI AGRO,
+C020,Yamuna Exports LLP,,
+C021,Horizon Textiles Pvt. Ltd.,HORIZON TEXTILES,
+C022,Aditya Retail Private Limited,ADITYA RETAIL; ADITYA RETAIL,
+C023,Kesari Pharma Pvt. Ltd.,KESARI PHARMA,
+C024,Ivory Ceramics LLP,IVORY CERAMICS; IVORY CERA,
+C025,Zephyr Textiles Pvt. Ltd.,ZEPHYR TEXTILES; ZEPHYR TEXTI,
+C026,Ember Agro Ltd,EMBER AGRO,Customer trades as 'BookBarn' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C027,Riddhi Steel LLC,RIDDHI STEEL,Invoices raised in USD; customer remits by SWIFT.
+C028,Dhruv Hospitality Inc,DHRUV HOSPITALITY; DHRUV HOSP,Invoices raised in USD; customer remits by SWIFT.
+C029,Aditya Infra Private Limited,ADITYA INFR,"Fortnightly retainer, fixed fee, net 15."
+C030,Orchid Infra LLP,ORCHID INFRA; ORCHID INFR,"Fortnightly retainer, fixed fee, net 15."
+C031,Raven Chemicals Pvt Ltd,,"Fortnightly retainer, fixed fee, net 15."
+C032,Sagar Software Ltd,SAGAR SOFTWARE,"Fortnightly retainer, fixed fee, net 15."
+C033,Vega Hospitality Private Limited,VEGA HOSPITALITY; VEGA HOSP,"Fortnightly retainer, fixed fee, net 15."

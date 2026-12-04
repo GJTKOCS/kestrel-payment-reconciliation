@@ -1,0 +1,12 @@
+From: Neha <neha@eastern.example>
+Date: 2027-01-01
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2430; amount Rs.4,800.00; paid on 29/12/2026; UTR 642574019007. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Neha
+Eastern Electronics Pvt. Ltd.

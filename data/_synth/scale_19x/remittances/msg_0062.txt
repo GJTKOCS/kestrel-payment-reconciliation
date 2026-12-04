@@ -1,0 +1,10 @@
+From: Anita <anita@fortune.example>
+Date: 2027-05-04
+
+Hi team,
+
+Payment for bill no. 335, amount ₹49,268.51, paid on 03/05/2027. 
+
+Regards,
+Anita
+Fortune Steel Pvt. Ltd.

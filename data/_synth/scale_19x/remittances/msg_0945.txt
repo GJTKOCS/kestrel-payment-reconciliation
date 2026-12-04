@@ -1,0 +1,10 @@
+From: Arjun <arjun@ishan.example>
+Date: 2027-01-26
+
+Hi team,
+
+Payment for ks-2326, ks/27-28/2327, inv 2328, ks/27-28/2329, amount inr 3,24,320.40, paid on 23/01/2027, utr 642570173619. 
+
+Regards,
+Arjun
+Ishan Steel Pvt. Ltd.

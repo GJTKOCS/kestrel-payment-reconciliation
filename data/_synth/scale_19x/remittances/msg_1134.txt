@@ -1,0 +1,12 @@
+From: Arjun <arjun@willow.example>
+Date: 2027-04-22
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2656; amount INR 41,300.00; paid on 20 Apr. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Willow Ceramics Pvt. Ltd.

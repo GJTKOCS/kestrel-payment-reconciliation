@@ -1,0 +1,10 @@
+From: Lukas <lukas@dynamo.example>
+Date: 2027-02-22
+
+Hi team,
+
+Payment for bill no. 2026, bill no. 2027, #2028, amount inr 1,16,428.00, paid on 22/02/2027, utr 642566012105. 
+
+Regards,
+Lukas
+Dynamo Textiles Private Limited

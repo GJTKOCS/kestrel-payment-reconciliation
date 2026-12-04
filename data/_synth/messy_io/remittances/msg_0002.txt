@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@kailash.example>
+Date: 2027-03-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0041; amount INR 25,736.51; paid on 13/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil
+Kailash Packaging Private Limited

@@ -1,0 +1,10 @@
+From: Isha <isha@tejas.example>
+Date: 2027-05-26
+
+Hi team,
+
+Payment for bill no. 2666, amount rs.41,300.00, paid today. 
+
+Regards,
+Isha
+Tejas Hospitality Ltd

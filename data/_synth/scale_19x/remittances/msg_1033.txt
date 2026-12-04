@@ -1,0 +1,12 @@
+From: Leena <leena@omega.example>
+Date: 2027-01-29
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-2453; amount ₹0.71 lakh; paid on 29/01/2027; UTR 642575440806. 
+
+Kindly confirm receipt.
+
+Regards,
+Leena
+Omega Infra LLP

@@ -1,0 +1,9 @@
+From: Sanjay <sanjay@vega.example>
+Date: 2027-01-09
+
+Hi team,
+
+Payment for bill no. 233, amount ₹0.48 lakh, paid on 08 jan, utr 642593274244. 
+
+Regards,
+Sanjay

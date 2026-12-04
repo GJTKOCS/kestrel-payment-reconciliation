@@ -1,0 +1,396 @@
+customer_id,legal_name,known_aliases,notes
+C001,Dynamo Retail Pvt Ltd,,
+C002,Trident Polymers Ltd,TRIDENT POLYMERS,
+C003,Tulsi Engineering Ltd,TULSI ENGINEERING; TULSI ENGIN,
+C004,Riddhi Paper Pvt Ltd,RIDDHI PAPER,
+C005,Nova Chemicals Pvt Ltd,,
+C006,Sterling Ceramics LLP,STERLING CERAMICS,
+C007,Nova Electronics Pvt. Ltd.,NOVA ELECTRONICS,
+C008,Ivory Steel Ltd,,
+C009,Yamuna Exports LLP,YAMUNA EXP,
+C010,Mangal Logistics Pvt. Ltd.,MANGAL LOGISTICS,
+C011,Mahima Motors Ltd,,
+C012,Riddhi Retail Pvt. Ltd.,RIDDHI RET,
+C013,Sagar Chemicals Pvt. Ltd.,SAGAR CHEMICALS,
+C014,Cedar Retail Pvt. Ltd.,CEDAR RETAIL,
+C015,Beacon Healthcare Pvt Ltd,,
+C016,Navkar Logistics Private Limited,NAVKAR LOGISTICS; NAVKAR LOGIS,
+C017,Mahima Exports Pvt Ltd,,
+C018,Nilgiri Paper LLP,NILGIRI PAPER,
+C019,Pragati Infra Pvt Ltd,PRAGATI INFRA; PRAGATI INFRA,
+C020,Fortune Agro Private Limited,FORTUNE AGRO,
+C021,Frontier Logistics Private Limited,FRONTIER LOGISTICS; FRONTIER LOGIST,
+C022,Nova Foods Private Limited,,
+C023,Willow Ceramics Pvt. Ltd.,WILLOW CERAM,
+C024,Mahima Foods Private Limited,MAHIMA FOODS; MAHIMA FOODS,
+C025,Nova Logistics LLP,,
+C026,Raven Ceramics Pvt. Ltd.,,
+C027,Kiran Ceramics Private Limited,KIRAN CERAMICS,
+C028,Utkarsh Electronics LLP,UTKARSH ELECTRONICS; UTKARSH ELEC,
+C029,Zephyr Engineering Pvt. Ltd.,ZEPHYR ENGI,
+C030,Jade Exports LLP,,
+C031,Mahima Chemicals Pvt. Ltd.,MAHIMA CHEMICALS; MAHIMA CHEMI,
+C032,Mahima Ceramics Ltd,MAHIMA CERAMICS,
+C033,Kesari Engineering Pvt Ltd,,
+C034,Dynamo Textiles Private Limited,DYNAMO TEXTILES,
+C035,Nova Engineering Ltd,,
+C036,Lumina Healthcare Private Limited,LUMINA HEALTHCARE,
+C037,Aurora Packaging Private Limited,AURORA PACK,
+C038,Indigo Steel LLP,,
+C039,Ganga Motors Pvt Ltd,GANGA MOTORS,
+C040,Pragati Polymers Pvt. Ltd.,,
+C041,Ganga Hospitality Pvt. Ltd.,GANGA HOSPI,
+C042,Vistara Software Private Limited,VISTARA SOFTWARE; VISTARA SOFTW,
+C043,Mangal Polymers Pvt. Ltd.,MANGAL POLYMERS,
+C044,Orchid Hospitality Pvt Ltd,,
+C045,Sapphire Textiles Ltd,SAPPHIRE TEXTILES; SAPPHIRE TEXTIL,
+C046,Bharat Agro Ltd,BHARAT AGRO; BHARAT AGRO,
+C047,Varun Motors Pvt. Ltd.,VARUN MOTORS; VARUN MOTOR,
+C048,Yamuna Polymers Pvt Ltd,YAMUNA POLYMERS,
+C049,Meridian Agro Private Limited,MERIDIAN AGRO,
+C050,Bharat Exports Ltd,BHARAT EXPORTS; BHARAT EXPORT,
+C051,Orchid Healthcare Private Limited,ORCHID HEALTHCARE,
+C052,Lakshya Logistics Private Limited,,
+C053,Kesari Textiles Pvt Ltd,KESARI TEX,
+C054,Everest Logistics LLP,EVEREST LOGIST,
+C055,Vistara Hospitality Private Limited,VISTARA HOSPITALITY; VISTARA HOS,
+C056,Agni Paper Private Limited,AGNI PAPER; AGNI PAP,
+C057,Fortune Steel LLP,,
+C058,Crescent Hospitality Pvt Ltd,CRESCENT HOSPITALITY,
+C059,Bharat Steel Pvt. Ltd.,BHARAT STEEL,
+C060,Jade Chemicals Pvt Ltd,JADE CHE,
+C061,Delta Software Pvt. Ltd.,,
+C062,Zephyr Ceramics Ltd,ZEPHYR CERAMICS,
+C063,Omega Motors Pvt. Ltd.,,
+C064,Amber Foods Private Limited,AMBER FOODS; AMBER FOODS,
+C065,Cobalt Engineering LLP,COBALT ENGINEERING,
+C066,Raven Healthcare Pvt Ltd,RAVEN HEALTHCARE,
+C067,Surya Electronics Pvt. Ltd.,SURYA ELECTRONICS,
+C068,Agni Chemicals LLP,AGNI CHEMICALS; AGNI CHE,
+C069,Bharat Infra LLP,BHARAT INFRA; BHARAT INF,
+C070,Indigo Paper Ltd,INDIGO PAPER,
+C071,Vega Engineering LLP,VEGA ENGINEERING,
+C072,Eastern Electronics Pvt. Ltd.,EASTERN ELEC,
+C073,Navkar Software Private Limited,NAVKAR SOFTWARE,
+C074,Prism Paper LLP,PRISM PAPE,
+C075,Cobalt Hospitality Pvt. Ltd.,COBALT HOSPITALITY,
+C076,Monarch Hospitality Pvt. Ltd.,MONARCH HOSPITALITY; MONARCH HOSP,
+C077,Kiran Healthcare Pvt Ltd,KIRAN HEALTHCARE,
+C078,Agni Engineering LLP,AGNI ENGINEERING,
+C079,Cedar Steel LLP,CEDAR STEEL; CEDAR STEEL,
+C080,Vertex Paper Pvt. Ltd.,VERTEX PAPER,
+C081,Chandra Paper LLP,CHANDRA PAPER; CHANDRA PAP,
+C082,Eastern Chemicals Ltd,,
+C083,Prism Healthcare Pvt Ltd,,
+C084,Tejas Packaging Pvt Ltd,,
+C085,Shakti Engineering LLP,SHAKTI ENGI,
+C086,Banyan Chemicals LLP,,
+C087,Ishan Software Pvt. Ltd.,ISHAN SOFTWARE,
+C088,Kiran Logistics Pvt Ltd,,
+C089,Saraswati Logistics Ltd,SARASWATI LOGISTICS; SARASWATI LOGIS,
+C090,Agni Pharma Ltd,,
+C091,Sterling Textiles Pvt. Ltd.,STERLING TEXTILES,
+C092,Beacon Hospitality LLP,,
+C093,Vistara Polymers Ltd,VISTARA POLYMERS,
+C094,Crescent Chemicals Private Limited,CRESCENT CHEMICALS; CRESCENT CHEM,
+C095,Ivory Foods Private Limited,IVORY FOODS,
+C096,Golden Textiles Pvt Ltd,GOLDEN TEXTILES,
+C097,Janak Retail Pvt. Ltd.,,
+C098,Shakti Electronics Pvt. Ltd.,SHAKTI ELECTRONICS,
+C099,Raven Paper LLP,RAVEN PAPER,
+C100,Sterling Ceramics Pvt Ltd,STERLING CERAMICS; STERLING CERA,
+C101,Willow Packaging Ltd,WILLOW PACKAG,
+C102,Harmony Retail Pvt Ltd,HARMONY RETAIL; HARMONY RETAIL,
+C103,Mahima Textiles Ltd,MAHIMA TEXTILES,
+C104,Kailash Textiles Private Limited,KAILASH TEXT,
+C105,Utkarsh Electronics Private Limited,,
+C106,Himalaya Ceramics Pvt. Ltd.,HIMALAYA CERAMICS; HIMALAYA CER,
+C107,Dynamo Electronics Pvt. Ltd.,DYNAMO ELECTRONICS,
+C108,Crescent Foods Private Limited,CRESCENT FOODS,
+C109,Delta Chemicals LLP,DELTA CHEMICALS; DELTA CHE,
+C110,Prism Steel Pvt. Ltd.,,
+C111,Delta Hospitality Pvt Ltd,DELTA HOSPITALITY,
+C112,Bharat Engineering Private Limited,BHARAT ENGI,
+C113,Utkarsh Hospitality Private Limited,UTKARSH HOSPITALITY; UTKARSH HOSP,
+C114,Kesari Chemicals Pvt Ltd,KESARI CHEMICALS,
+C115,Vega Agro LLP,VEGA AGRO,
+C116,Frontier Paper Pvt. Ltd.,,
+C117,Nilgiri Engineering Ltd,,
+C118,Shakti Electronics Pvt Ltd,SHAKTI ELEC,
+C119,Lakshya Pharma Ltd,LAKSHYA PHA,
+C120,Vistara Exports Pvt. Ltd.,,
+C121,Tulsi Exports Ltd,TULSI EXPORTS; TULSI EXPO,
+C122,Ember Healthcare Pvt. Ltd.,EMBER HEALTHCARE,
+C123,Indigo Ceramics Pvt Ltd,INDIGO CERAMICS; INDIGO CERA,
+C124,Cobalt Ceramics Ltd,COBALT CERAMICS; COBALT CERAM,
+C125,Omega Paper Pvt. Ltd.,OMEGA PAPER,
+C126,Ganga Engineering Ltd,GANGA ENGINEERING,
+C127,Oasis Ceramics Private Limited,OASIS CERAMICS,
+C128,Quantum Chemicals LLP,,
+C129,Omega Pharma LLP,,
+C130,Unity Electronics Pvt. Ltd.,UNITY ELECTRONICS,
+C131,Cobalt Software Ltd,COBALT SOFTWA,
+C132,Tulsi Pharma Pvt. Ltd.,TULSI PHARMA,
+C133,Sterling Paper Ltd,STERLING PAP,
+C134,Vertex Electronics Pvt Ltd,VERTEX ELECTRONICS; VERTEX ELEC,
+C135,Quantum Electronics Private Limited,QUANTUM ELECTRONICS,
+C136,Sterling Hospitality Pvt. Ltd.,STERLING HOSPITALITY; STERLING HOSPI,
+C137,Vertex Retail Private Limited,,
+C138,Cobalt Healthcare Ltd,,
+C139,Beacon Motors Ltd,BEACON MOTORS,
+C140,Varun Electronics LLP,VARUN ELE,
+C141,Amber Foods Ltd,,
+C142,Nilgiri Software Private Limited,,
+C143,Vistara Polymers Pvt. Ltd.,VISTARA POLY,
+C144,Crescent Exports Private Limited,CRESCENT EXPORTS,
+C145,Mahima Textiles Pvt Ltd,,
+C146,Omega Software Private Limited,OMEGA SOFTWARE,
+C147,Delta Foods Pvt. Ltd.,DELTA FOODS; DELTA FOO,
+C148,Pioneer Software Private Limited,PIONEER SOFTWARE; PIONEER SOFT,
+C149,Meridian Infra Ltd,,
+C150,Ganga Packaging LLP,GANGA PACKAGING,
+C151,Ishan Chemicals Private Limited,,
+C152,Eastern Pharma Private Limited,EASTERN PHARMA,
+C153,Bharat Ceramics Private Limited,BHARAT CERAMICS,
+C154,Zephyr Foods Ltd,ZEPHYR FOODS,
+C155,Himalaya Healthcare Pvt. Ltd.,HIMALAYA HEALTHCARE,
+C156,Fortune Agro Ltd,,
+C157,Himalaya Ceramics Private Limited,HIMALAYA CERAMICS,
+C158,Golden Steel Private Limited,,
+C159,Nilgiri Packaging LLP,NILGIRI PACKAGING; NILGIRI PACKA,
+C160,Tulsi Paper Private Limited,TULSI PAPE,
+C161,Riddhi Motors Ltd,,
+C162,Chandra Motors Pvt. Ltd.,CHANDRA MOTORS; CHANDRA MOT,
+C163,Garuda Retail Ltd,GARUDA RETAIL,
+C164,Tulsi Steel LLP,,
+C165,Unity Foods Private Limited,UNITY FOODS; UNITY FOO,
+C166,Orchid Paper LLP,ORCHID PAPER,
+C167,Harmony Ceramics Pvt. Ltd.,,
+C168,Cobalt Software Pvt Ltd,COBALT SOFT,
+C169,Cedar Pharma Pvt Ltd,,
+C170,Delta Motors Pvt. Ltd.,,
+C171,Unity Ceramics Private Limited,,
+C172,Cedar Retail Pvt Ltd,CEDAR RETAIL; CEDAR RETAIL,
+C173,Pragati Engineering Ltd,,
+C174,Nilgiri Logistics Ltd,NILGIRI LOGISTICS,
+C175,Aditya Paper LLP,,
+C176,Varun Foods Private Limited,VARUN FOODS,
+C177,Golden Motors Ltd,GOLDEN MOTORS,
+C178,Kesari Agro Pvt Ltd,KESARI AGRO,
+C179,Horizon Hospitality LLP,HORIZON HOSP,
+C180,Sterling Pharma Pvt Ltd,STERLING PHARMA,
+C181,Aditya Logistics LLP,ADITYA LOGISTICS,
+C182,Kesari Packaging LLP,,
+C183,Dhruv Polymers Pvt Ltd,,
+C184,Ishan Engineering Ltd,ISHAN ENGINEERING; ISHAN ENGI,
+C185,Agni Pharma LLP,AGNI PHARMA; AGNI PHARMA,
+C186,Tulsi Packaging Private Limited,TULSI PACK,
+C187,Cedar Packaging Pvt Ltd,CEDAR PACKAGING; CEDAR PACKAG,
+C188,Lakshya Hospitality Pvt Ltd,LAKSHYA HOSPITALITY,
+C189,Pragati Healthcare Pvt Ltd,,
+C190,Kesari Electronics LLP,KESARI ELECTR,
+C191,Saraswati Pharma Ltd,SARASWATI PHARMA,
+C192,Orchid Packaging Pvt Ltd,,
+C193,Bharat Retail Pvt. Ltd.,,
+C194,Cobalt Foods Pvt Ltd,COBALT FOODS,
+C195,Jade Polymers Pvt Ltd,JADE POLYMERS,
+C196,Shakti Agro Private Limited,,
+C197,Himalaya Software Pvt. Ltd.,HIMALAYA SOFTWARE,
+C198,Harmony Electronics Pvt Ltd,HARMONY ELECTRONICS,
+C199,Saraswati Exports LLP,,
+C200,Agni Steel LLP,AGNI STEEL; AGNI STEEL,
+C201,Frontier Pharma Pvt Ltd,FRONTIER PHAR,
+C202,Zephyr Steel LLP,ZEPHYR STEEL; ZEPHYR STEE,
+C203,Pragati Infra Ltd,PRAGATI INFRA,
+C204,Himalaya Agro Pvt. Ltd.,HIMALAYA AGRO; HIMALAYA AGRO,
+C205,Mangal Engineering Private Limited,,
+C206,Lumina Polymers Pvt. Ltd.,LUMINA POLYMERS; LUMINA POLYME,
+C207,Kailash Ceramics LLP,,
+C208,Willow Paper Private Limited,WILLOW PAPER; WILLOW PAPER,
+C209,Lumina Pharma Private Limited,LUMINA PHARMA; LUMINA PHAR,
+C210,Dhruv Motors Ltd,DHRUV MOTOR,
+C211,Beacon Software Ltd,,
+C212,Janak Ceramics Ltd,JANAK CERAMICS; JANAK CER,
+C213,Mangal Textiles Pvt Ltd,,
+C214,Navkar Paper Pvt Ltd,NAVKAR PAPER,
+C215,Cobalt Infra LLP,COBALT INFRA,
+C216,Frontier Agro Pvt. Ltd.,,
+C217,Vistara Packaging Pvt Ltd,VISTARA PACKAGING,
+C218,Navkar Exports Pvt. Ltd.,,
+C219,Horizon Packaging LLP,HORIZON PACKAGING; HORIZON PACK,
+C220,Garuda Ceramics Pvt Ltd,GARUDA CERAMICS,
+C221,Ishan Chemicals LLP,,
+C222,Ishan Retail Pvt Ltd,ISHAN RETA,
+C223,Banyan Paper Private Limited,BANYAN PAPER,
+C224,Amber Healthcare Ltd,AMBER HEALTHCARE; AMBER HEALTH,
+C225,Tejas Pharma Ltd,TEJAS PHARM,
+C226,Indigo Agro LLP,INDIGO AGRO,
+C227,Quantum Exports Ltd,QUANTUM EXPORTS; QUANTUM EXPO,
+C228,Prism Engineering Pvt. Ltd.,,
+C229,Varun Paper Ltd,VARUN PAPER,
+C230,Ganga Hospitality Ltd,GANGA HOSPITALITY; GANGA HOSPIT,
+C231,Horizon Software Private Limited,HORIZON SOFT,
+C232,Oasis Agro Pvt. Ltd.,OASIS AGRO,
+C233,Dhruv Logistics Private Limited,DHRUV LOGISTICS,
+C234,Cedar Foods LLP,,
+C235,Kesari Chemicals Ltd,KESARI CHEMICALS,
+C236,Fortune Healthcare LLP,FORTUNE HEALTHCARE,
+C237,Amber Engineering Pvt Ltd,,
+C238,Frontier Software Pvt. Ltd.,FRONTIER SOFTWARE; FRONTIER SOFT,
+C239,Lakshya Motors Ltd,LAKSHYA MOTORS,
+C240,Horizon Engineering LLP,HORIZON ENGIN,
+C241,Yamuna Steel Pvt Ltd,YAMUNA STEEL,
+C242,Riddhi Healthcare Ltd,RIDDHI HEALTHCARE,
+C243,Golden Agro LLP,,
+C244,Aditya Packaging LLP,ADITYA PACKAGING,
+C245,Surya Logistics Pvt. Ltd.,SURYA LOGIS,
+C246,Surya Retail LLP,SURYA RETAIL; SURYA RETAI,
+C247,Eastern Software Private Limited,EASTERN SOFTWARE; EASTERN SOFTWA,
+C248,Ivory Agro Private Limited,IVORY AGRO,
+C249,Unity Retail Private Limited,UNITY RETAIL; UNITY RETAI,
+C250,Garuda Software Pvt. Ltd.,GARUDA SOFTWARE,
+C251,Willow Steel LLP,WILLOW STEEL,
+C252,Ember Engineering Ltd,EMBER ENGINEERING; EMBER ENG,
+C253,Harmony Motors Pvt Ltd,HARMONY MOTORS,
+C254,Utkarsh Engineering Private Limited,UTKARSH ENGINEERING,
+C255,Crescent Paper Ltd,CRESCENT PAPER; CRESCENT PAPER,
+C256,Aditya Engineering Pvt. Ltd.,ADITYA ENGINEERING; ADITYA ENGI,
+C257,Himalaya Steel LLP,HIMALAYA STEEL,
+C258,Vistara Pharma Pvt. Ltd.,VISTARA PHARMA,
+C259,Beacon Logistics LLP,BEACON LOGISTICS,
+C260,Mahima Paper Ltd,MAHIMA PAPER; MAHIMA PAPER,
+C261,Beacon Agro Ltd,,
+C262,Saraswati Pharma LLP,SARASWATI PHARMA,
+C263,Nilgiri Engineering Pvt Ltd,NILGIRI ENGINEERING,
+C264,Dhruv Steel Pvt. Ltd.,,
+C265,Utkarsh Pharma Pvt. Ltd.,UTKARSH PHARMA,
+C266,Crescent Healthcare Pvt Ltd,CRESCENT HEALTHCARE,
+C267,Everest Paper Private Limited,EVEREST PAPER,
+C268,Oasis Exports Pvt. Ltd.,OASIS EXPORTS,
+C269,Mahima Pharma LLP,,
+C270,Lakshya Electronics Private Limited,LAKSHYA ELECTRONICS,
+C271,Frontier Hospitality Pvt Ltd,FRONTIER HOSPITALITY; FRONTIER HOSPIT,
+C272,Nilgiri Infra Ltd,NILGIRI INFRA,
+C273,Tejas Engineering LLP,TEJAS ENGINE,
+C274,Lumina Textiles LLP,LUMINA TEXTILES,
+C275,Surya Polymers LLP,SURYA POLYMERS,
+C276,Aurora Healthcare Ltd,,
+C277,Shakti Chemicals Ltd,SHAKTI CHEM,
+C278,Himalaya Logistics Pvt. Ltd.,HIMALAYA LOGI,
+C279,Everest Motors Pvt Ltd,EVEREST MOTO,
+C280,Oasis Paper LLP,,
+C281,Dhruv Engineering Private Limited,,
+C282,Unity Retail Ltd,,
+C283,Orchid Steel LLP,,
+C284,Saraswati Textiles Private Limited,SARASWATI TEXT,
+C285,Ishan Steel Pvt. Ltd.,ISHAN STEEL,
+C286,Trident Engineering LLP,TRIDENT ENGINEERING; TRIDENT ENGI,
+C287,Cedar Healthcare Pvt Ltd,,
+C288,Kailash Motors Private Limited,KAILASH MOTO,
+C289,Kiran Packaging Private Limited,KIRAN PACKAGING,
+C290,Amber Logistics Pvt Ltd,AMBER LOGIST,
+C291,Tejas Hospitality Ltd,TEJAS HOSPIT,
+C292,Sterling Retail Private Limited,STERLING RETAIL,
+C293,Tejas Chemicals LLP,TEJAS CHEMICALS,
+C294,Dynamo Packaging LLP,DYNAMO PACKAGING,
+C295,Pioneer Foods Pvt. Ltd.,PIONEER FOODS; PIONEER FOOD,
+C296,Bharat Software LLP,BHARAT SOF,
+C297,Varun Paper LLP,VARUN PAPER,
+C298,Cedar Chemicals Private Limited,CEDAR CHEMICALS; CEDAR CHEM,
+C299,Aditya Steel Pvt. Ltd.,ADITYA STEEL,
+C300,Chandra Exports Pvt. Ltd.,CHANDRA EXP,
+C301,Garuda Agro Private Limited,GARUDA AGRO; GARUDA AGRO,Customer trades as 'TechTonic' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C302,Vega Logistics Ltd,VEGA LOGISTICS; VEGA LOG,Customer trades as 'CraftCorner' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C303,Nova Retail LLP,NOVA RETAIL; NOVA RET,Customer trades as 'ShopEase78' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C304,Riddhi Packaging Pvt. Ltd.,RIDDHI PACKAGING,Customer trades as 'ShopEase' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C305,Quantum Exports Private Limited,QUANTUM EXPORTS; QUANTUM EXPO,Customer trades as 'FreshKart' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C306,Apex Software Ltd,APEX SOFTWARE,Customer trades as 'PetPal' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C307,Jade Electronics Ltd,JADE ELECT,Customer trades as 'FreshKart' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C308,Shakti Engineering Pvt Ltd,SHAKTI ENGINEERING; SHAKTI ENGINE,Customer trades as 'GreenBasket' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C309,Ember Logistics Pvt Ltd,EMBER LOGISTICS,Customer trades as 'AutoMitra98' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C310,Janak Paper Ltd,JANAK PAPER,Customer trades as 'SnackStop8' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C311,Riddhi Polymers Ltd,RIDDHI POLYMERS; RIDDHI POL,Customer trades as 'GreenBasket51' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C312,Tulsi Exports Pvt. Ltd.,TULSI EXPORTS,Customer trades as 'SnackStop' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C313,Navkar Infra Pvt. Ltd.,,Customer trades as 'BookBarn7' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C314,Everest Foods Pvt. Ltd.,EVEREST FOODS,Customer trades as 'CraftCorner' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C315,Vertex Logistics LLP,VERTEX LOGISTICS,Customer trades as 'KidZone' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C316,Fortune Steel Pvt. Ltd.,FORTUNE STEEL; FORTUNE STEEL,Customer trades as 'GreenBasket' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C317,Aditya Healthcare Pvt Ltd,ADITYA HEALTHCARE; ADITYA HEALTH,Customer trades as 'GearUp' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C318,Beacon Pharma LLP,BEACON PHARMA; BEACON PHARM,Customer trades as 'TechTonic' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C319,Aurora Logistics Private Limited,AURORA LOGIS,Customer trades as 'PetPal' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C320,Ganga Retail LLP,GANGA RETAIL,Customer trades as 'PetPal' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C321,Bharat Steel LLP,BHARAT STEEL; BHARAT STE,Customer trades as 'SnackStop' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C322,Trident Motors Pvt. Ltd.,TRIDENT MOTORS,Customer trades as 'DailyDeals15' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C323,Prism Retail Pvt Ltd,PRISM RETAIL,Customer trades as 'GearUp' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C324,Frontier Electronics Private Limited,FRONTIER ELECTRONICS,Customer trades as 'DailyDeals70' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C325,Janak Engineering Pvt. Ltd.,JANAK ENGINE,Customer trades as 'Decorista' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C326,Janak Chemicals LLP,,Customer trades as 'MediQuick' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C327,Everest Agro Private Limited,EVEREST AGRO,Customer trades as 'CraftCorner46' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C328,Harmony Infra Pvt. Ltd.,,Customer trades as 'FreshKart' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C329,Prism Retail Ltd,PRISM RETAIL,Customer trades as 'PetPal' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C330,Pioneer Engineering Pvt. Ltd.,PIONEER ENG,Customer trades as 'GearUp' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C331,Nilgiri Steel Inc,NILGIRI STEE,Invoices raised in USD; customer remits by SWIFT.
+C332,Dynamo Textiles LLC,DYNAMO TEXTIL,Invoices raised in USD; customer remits by SWIFT.
+C333,Banyan Foods Corp,,Invoices raised in USD; customer remits by SWIFT.
+C334,Zephyr Agro Inc,ZEPHYR AGRO; ZEPHYR AGRO,Invoices raised in USD; customer remits by SWIFT.
+C335,Zephyr Textiles SAS,ZEPHYR TEXTILES,Invoices raised in EUR; customer remits by SWIFT.
+C336,Vega Ceramics GmbH,VEGA CERAMICS,Invoices raised in EUR; customer remits by SWIFT.
+C337,Himalaya Infra LLC,,Invoices raised in USD; customer remits by SWIFT.
+C338,Ember Ceramics Inc,EMBER CERAMICS,Invoices raised in USD; customer remits by SWIFT.
+C339,Trident Packaging SAS,TRIDENT PACKAGING,Invoices raised in EUR; customer remits by SWIFT.
+C340,Cedar Motors Inc,CEDAR MOTORS,Invoices raised in USD; customer remits by SWIFT.
+C341,Utkarsh Logistics SAS,UTKARSH LOGIST,Invoices raised in EUR; customer remits by SWIFT.
+C342,Cobalt Engineering Inc,COBALT ENGINEERING,Invoices raised in USD; customer remits by SWIFT.
+C343,Ganga Hospitality Corp,,Invoices raised in USD; customer remits by SWIFT.
+C344,Ivory Chemicals BV,IVORY CHEMICALS,Invoices raised in EUR; customer remits by SWIFT.
+C345,Ishan Engineering LLC,ISHAN ENGINE,Invoices raised in USD; customer remits by SWIFT.
+C346,Saraswati Ceramics GmbH,,Invoices raised in EUR; customer remits by SWIFT.
+C347,Utkarsh Retail GmbH,UTKARSH RETAIL,Invoices raised in EUR; customer remits by SWIFT.
+C348,Lumina Chemicals LLC,LUMINA CHEMICALS; LUMINA CHEMIC,Invoices raised in USD; customer remits by SWIFT.
+C349,Shakti Infra LLC,SHAKTI INFRA; SHAKTI INFR,Invoices raised in USD; customer remits by SWIFT.
+C350,Yamuna Healthcare BV,YAMUNA HEALTHCARE,Invoices raised in EUR; customer remits by SWIFT.
+C351,Sterling Healthcare SAS,STERLING HEALTHCARE; STERLING HEALT,Invoices raised in EUR; customer remits by SWIFT.
+C352,Frontier Polymers LLC,FRONTIER POLYMERS,Invoices raised in USD; customer remits by SWIFT.
+C353,Cobalt Paper Corp,COBALT PAPER; COBALT PAPER,Invoices raised in USD; customer remits by SWIFT.
+C354,Oasis Packaging Corp,,Invoices raised in USD; customer remits by SWIFT.
+C355,Ganga Exports BV,,Invoices raised in EUR; customer remits by SWIFT.
+C356,Ishan Textiles SAS,ISHAN TEXTILES,Invoices raised in EUR; customer remits by SWIFT.
+C357,Amber Infra Corp,AMBER INFRA; AMBER INF,Invoices raised in USD; customer remits by SWIFT.
+C358,Jade Engineering LLC,JADE ENGINEERING,Invoices raised in USD; customer remits by SWIFT.
+C359,Banyan Pharma LLC,BANYAN PHARMA; BANYAN PHARM,Invoices raised in USD; customer remits by SWIFT.
+C360,Varun Healthcare Inc,VARUN HEA,Invoices raised in USD; customer remits by SWIFT.
+C361,Nova Ceramics Inc,NOVA CERA,Invoices raised in USD; customer remits by SWIFT.
+C362,Ishan Hospitality LLC,ISHAN HOSPITALITY,Invoices raised in USD; customer remits by SWIFT.
+C363,Everest Steel SAS,EVEREST STEEL; EVEREST STE,Invoices raised in EUR; customer remits by SWIFT.
+C364,Tulsi Ceramics SAS,TULSI CERAMICS,Invoices raised in EUR; customer remits by SWIFT.
+C365,Kesari Foods SAS,KESARI FOODS,Invoices raised in EUR; customer remits by SWIFT.
+C366,Pragati Foods GmbH,,Invoices raised in EUR; customer remits by SWIFT.
+C367,Surya Textiles LLC,,Invoices raised in USD; customer remits by SWIFT.
+C368,Zephyr Hospitality GmbH,ZEPHYR HOSPITALITY; ZEPHYR HOS,Invoices raised in EUR; customer remits by SWIFT.
+C369,Aditya Electronics LLC,,Invoices raised in USD; customer remits by SWIFT.
+C370,Sapphire Software GmbH,SAPPHIRE SOFTWARE,Invoices raised in EUR; customer remits by SWIFT.
+C371,Utkarsh Chemicals Private Limited,UTKARSH CHEMICALS,"Fortnightly retainer, fixed fee, net 15."
+C372,Cedar Healthcare Ltd,CEDAR HEALTHCARE,"Fortnightly retainer, fixed fee, net 15."
+C373,Omega Infra LLP,OMEGA INFRA,"Fortnightly retainer, fixed fee, net 15."
+C374,Nova Polymers Private Limited,NOVA POLYMERS; NOVA POL,"Fortnightly retainer, fixed fee, net 15."
+C375,Vertex Logistics Ltd,,"Fortnightly retainer, fixed fee, net 15."
+C376,Mangal Engineering Pvt. Ltd.,MANGAL ENGIN,"Fortnightly retainer, fixed fee, net 15."
+C377,Lakshya Textiles LLP,LAKSHYA TEXTI,"Fortnightly retainer, fixed fee, net 15."
+C378,Meridian Textiles Ltd,MERIDIAN TEXT,"Fortnightly retainer, fixed fee, net 15."
+C379,Yamuna Healthcare Pvt. Ltd.,YAMUNA HEALTHCARE,"Fortnightly retainer, fixed fee, net 15."
+C380,Riddhi Software Private Limited,RIDDHI SOFTWA,"Fortnightly retainer, fixed fee, net 15."
+C381,Pioneer Chemicals Private Limited,,"Fortnightly retainer, fixed fee, net 15."
+C382,Dynamo Engineering Ltd,,"Fortnightly retainer, fixed fee, net 15."
+C383,Harmony Engineering LLP,HARMONY ENG,"Fortnightly retainer, fixed fee, net 15."
+C384,Bharat Agro Pvt Ltd,BHARAT AGRO; BHARAT AGRO,"Fortnightly retainer, fixed fee, net 15."
+C385,Chandra Healthcare Private Limited,CHANDRA HEALTH,"Fortnightly retainer, fixed fee, net 15."
+C386,Lakshya Software LLP,,"Fortnightly retainer, fixed fee, net 15."
+C387,Vistara Foods Ltd,VISTARA FOODS,"Fortnightly retainer, fixed fee, net 15."
+C388,Saraswati Agro Private Limited,SARASWATI AGRO,"Fortnightly retainer, fixed fee, net 15."
+C389,Apex Textiles Ltd,,"Fortnightly retainer, fixed fee, net 15."
+C390,Sagar Agro Private Limited,,"Fortnightly retainer, fixed fee, net 15."
+C391,Riddhi Textiles Ltd,RIDDHI TEXTILES; RIDDHI TEX,"Fortnightly retainer, fixed fee, net 15."
+C392,Nova Software Private Limited,NOVA SOFT,"Fortnightly retainer, fixed fee, net 15."
+C393,Mangal Agro Private Limited,MANGAL AGRO,"Fortnightly retainer, fixed fee, net 15."
+C394,Zephyr Polymers Private Limited,ZEPHYR POLYMERS,"Fortnightly retainer, fixed fee, net 15."
+C395,Surya Infra Pvt. Ltd.,SURYA INFRA,"Fortnightly retainer, fixed fee, net 15."

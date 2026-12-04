@@ -1,0 +1,10 @@
+From: Rahul <rahul@varun.example>
+Date: 2027-01-07
+
+Hi team,
+
+Payment for #1488, amount inr 8,532.05, paid yesterday. 
+
+Regards,
+Rahul
+Varun Healthcare Inc

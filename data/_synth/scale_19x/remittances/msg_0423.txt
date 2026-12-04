@@ -1,0 +1,10 @@
+From: Manoj <manoj@aditya.example>
+Date: 2027-04-01
+
+Hi team,
+
+Payment for ks-0995, amount inr 91,783.35, paid on 29/03/2027, utr 642528117569. 
+
+Regards,
+Manoj
+Aditya Paper LLP

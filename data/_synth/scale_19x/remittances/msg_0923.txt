@@ -1,0 +1,11 @@
+From: Priya <priya@dhruv.example>
+Date: 2027-04-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2227, #2228; amount ₹1.51 lakh; paid on 04/04/2027; UTR 642568834380. 
+
+Kindly confirm receipt.
+
+Regards,
+Priya

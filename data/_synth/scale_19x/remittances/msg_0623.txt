@@ -1,0 +1,12 @@
+From: Asha <asha@tulsi.example>
+Date: 2026-12-25
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1367; amount ₹2.64 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Asha
+Tulsi Exports Pvt. Ltd.

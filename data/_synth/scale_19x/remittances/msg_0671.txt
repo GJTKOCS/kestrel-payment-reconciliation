@@ -1,0 +1,12 @@
+From: Meera <meera@nilgiri.example>
+Date: 2027-02-02
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1464; amount Rs.2,50,216.05; paid on 02 Feb. 
+
+Kindly confirm receipt.
+
+Regards,
+Meera
+Nilgiri Logistics Ltd

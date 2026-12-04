@@ -1,0 +1,10 @@
+From: Lukas <lukas@oasis.example>
+Date: 2027-01-25
+
+Hi team,
+
+Payment for #1094, amount inr 80,800.50, paid on 25 jan. 
+
+Regards,
+Lukas
+Oasis Exports Pvt. Ltd.

@@ -1,0 +1,10 @@
+From: Arjun <arjun@ishan.example>
+Date: 2027-03-27
+
+Hi team,
+
+Payment for #913, amount ₹0.38 lakh, paid on 26/03/2027, utr 642524764682. 
+
+Regards,
+Arjun
+Ishan Steel Pvt. Ltd.

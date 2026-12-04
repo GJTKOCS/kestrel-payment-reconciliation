@@ -1,0 +1,12 @@
+From: Rahul <rahul@garuda.example>
+Date: 2027-02-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 78; amount ₹0.47 lakh; paid yesterday; UTR 642591202698. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Garuda Retail Pvt. Ltd.

@@ -1,0 +1,12 @@
+From: Grace <grace@cedar.example>
+Date: 2027-01-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 930; amount ₹19,392.12; paid on Thursday; UTR 642525413470. 
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Cedar Chemicals Private Limited

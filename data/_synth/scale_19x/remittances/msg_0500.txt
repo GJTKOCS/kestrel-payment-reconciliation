@@ -1,0 +1,12 @@
+From: Kavya <kavya@mahima.example>
+Date: 2026-12-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1143; amount INR 24,204.75; paid on 10 Dec; UTR 642535308912. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Mahima Exports Pvt Ltd

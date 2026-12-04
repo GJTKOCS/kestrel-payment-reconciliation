@@ -1,0 +1,12 @@
+From: Grace <grace@vertex.example>
+Date: 2027-04-09
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1102; amount Rs.33,042.01; paid on 09 Apr; UTR 642533543981. 
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Vertex Retail Private Limited

@@ -1,0 +1,10 @@
+From: Manoj <manoj@fortune.example>
+Date: 2027-02-21
+
+Hi team,
+
+Payment for #1964, #1965, amount rs.2,41,634.50, paid today, utr 642565005233. 
+
+Regards,
+Manoj
+Fortune Healthcare LLP

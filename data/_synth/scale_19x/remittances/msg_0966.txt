@@ -1,0 +1,12 @@
+From: Hari <hari@amber.example>
+Date: 2027-01-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2405; amount Rs.24,700.00; paid on 21 Jan; UTR 642571700691. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Amber Foods Private Limited

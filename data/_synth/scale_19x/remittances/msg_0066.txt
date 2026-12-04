@@ -1,0 +1,12 @@
+From: Arjun <arjun@utkarsh.example>
+Date: 2027-01-30
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 342; amount Rs.3,794.49; paid on 30/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Utkarsh Retail GmbH

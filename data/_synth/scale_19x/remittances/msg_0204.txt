@@ -1,0 +1,11 @@
+From: Sneha <sneha@bharat.example>
+Date: 2027-02-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for the January freight handling invoice for Jaipur; amount Rs.88,494.10; paid on 13/02/2027; UTR 642508456812. 
+
+Kindly confirm receipt.
+
+Regards,
+Sneha

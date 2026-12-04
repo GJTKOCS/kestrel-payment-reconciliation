@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.llm_cache.jsonl
+*.zip
+transcripts/
+HANDOFF.md
+.env*

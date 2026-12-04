@@ -1,0 +1,10 @@
+From: Rahul <rahul@orchid.example>
+Date: 2027-03-15
+
+Hi team,
+
+Payment for inv 1158, amount ₹2.06 lakh, paid on 14 mar. 
+
+Regards,
+Rahul
+Orchid Packaging Pvt Ltd

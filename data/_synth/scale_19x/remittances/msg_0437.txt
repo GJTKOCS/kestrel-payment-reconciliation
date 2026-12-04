@@ -1,0 +1,12 @@
+From: Sanjay <sanjay@mangal.example>
+Date: 2027-05-05
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1021; amount Rs.85,788.36; paid on 04 May. 
+
+Kindly confirm receipt.
+
+Regards,
+Sanjay
+Mangal Engineering Private Limited

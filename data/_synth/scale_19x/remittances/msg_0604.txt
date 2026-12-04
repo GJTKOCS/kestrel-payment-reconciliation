@@ -1,0 +1,10 @@
+From: Rohit <rohit@tejas.example>
+Date: 2027-05-06
+
+Hi team,
+
+Payment for #1326, amount ₹2,06,500.00, paid yesterday. 
+
+Regards,
+Rohit
+Tejas Engineering LLP

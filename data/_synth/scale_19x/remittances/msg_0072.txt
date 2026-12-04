@@ -1,0 +1,12 @@
+From: Leena <leena@banyan.example>
+Date: 2027-03-05
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #349; amount ₹0.00 lakh; paid on 05/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Leena
+Banyan Foods Corp

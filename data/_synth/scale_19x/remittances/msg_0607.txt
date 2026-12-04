@@ -1,0 +1,11 @@
+From: Divya <divya@harmony.example>
+Date: 2027-05-17
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-1336; amount INR 2,14,161.15; paid on 17 May; UTR 642543995124. 
+
+Kindly confirm receipt.
+
+Regards,
+Divya

@@ -1,0 +1,12 @@
+From: Ritu <ritu@navkar.example>
+Date: 2027-03-09
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 132; amount ₹0.06 lakh; paid on 09 Mar; UTR 642592984012. We have deducted the 2% early-payment discount of Rs.118.00 from the invoice total of INR 5,900.00.
+
+Kindly confirm receipt.
+
+Regards,
+Ritu
+Navkar Retail Pvt Ltd

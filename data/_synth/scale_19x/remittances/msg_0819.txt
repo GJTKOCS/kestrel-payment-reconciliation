@@ -1,0 +1,10 @@
+From: Rohit <rohit@saraswati.example>
+Date: 2027-03-03
+
+Hi team,
+
+Payment for #1794, inv 1795, ks/27-28/1796, bill no. 1797, amount inr 1,47,871.40, paid on 28 feb. 
+
+Regards,
+Rohit
+Saraswati Pharma LLP

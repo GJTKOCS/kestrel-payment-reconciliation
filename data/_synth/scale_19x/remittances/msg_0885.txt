@@ -1,0 +1,12 @@
+From: Neha <neha@surya.example>
+Date: 2027-04-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2060; amount INR 3,23,320.00; paid on 12 Apr. 
+
+Kindly confirm receipt.
+
+Regards,
+Neha
+Surya Logistics Pvt. Ltd.

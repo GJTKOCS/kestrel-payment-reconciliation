@@ -1,0 +1,11 @@
+From: Nikhil <nikhil@himalaya.example>
+Date: 2027-04-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS/27-28/2052, inv 2053, KS/27-28/2054, inv 2055; amount ₹2.49 lakh; paid on 08 Apr; UTR 642566274857. 
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil

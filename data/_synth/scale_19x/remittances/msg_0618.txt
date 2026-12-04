@@ -1,0 +1,12 @@
+From: Nikhil <nikhil@cobalt.example>
+Date: 2027-02-23
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1357; amount ₹0.00 lakh; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Nikhil
+Cobalt Paper Corp

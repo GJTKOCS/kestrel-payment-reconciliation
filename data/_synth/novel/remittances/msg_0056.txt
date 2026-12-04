@@ -1,0 +1,12 @@
+From: Hari <hari@agni.example>
+Date: 2027-04-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 143; amount Rs.1,47,500.00; paid yesterday. Amount rounded off to the nearest rupee ten.
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Agni Textiles Private Limited

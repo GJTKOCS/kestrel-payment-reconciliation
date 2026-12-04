@@ -1,0 +1,10 @@
+From: Divya <divya@nova.example>
+Date: 2027-01-11
+
+Hi team,
+
+Payment for bill no. 2402, amount ₹1.35 lakh, paid yesterday, utr 642571494668. Final part, invoice now fully settled.
+
+Regards,
+Divya
+Nova Logistics LLP

@@ -1,0 +1,12 @@
+From: Farhan <farhan@beacon.example>
+Date: 2027-03-04
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #136; amount INR 41,300.00; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Beacon Hospitality Pvt Ltd

@@ -1,0 +1,13 @@
+PAYMENT ADVICE
+Yamuna Healthcare BV
+Advice No: PA/83912    Date: 2027-01-01
+To: Kestrel Supplies Pvt Ltd - Accounts Receivable
+
+Sr  Particulars
+----------------------------------------
+1.  inv 591
+----------------------------------------
+Total amount paid: INR 476.23
+Value date: 2026-12-31
+
+This is a system generated advice and does not require a signature.

@@ -1,0 +1,10 @@
+From: Lukas <lukas@mahima.example>
+Date: 2027-03-05
+
+Hi team,
+
+Payment for ks/27-28/0067, inv 68, amount ₹5.12 lakh, paid on 04/03/2027, utr 642559580165. 
+
+Regards,
+Lukas
+Mahima Paper Ltd

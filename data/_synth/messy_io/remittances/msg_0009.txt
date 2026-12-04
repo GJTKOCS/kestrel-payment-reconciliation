@@ -1,0 +1,10 @@
+From: John <john@beacon.example>
+Date: 2027-04-13
+
+Hi team,
+
+Payment for bill no. 57, amount inr 2,95,000.00, paid on 12/04/2027, utr 642590282054. 
+
+Regards,
+John
+Beacon Steel Pvt Ltd

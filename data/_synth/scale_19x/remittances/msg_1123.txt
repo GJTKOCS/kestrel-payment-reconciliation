@@ -1,0 +1,10 @@
+From: Pooja <pooja@delta.example>
+Date: 2027-04-19
+
+Hi team,
+
+Payment for inv 2645, amount ₹91,783.35, paid today. 
+
+Regards,
+Pooja
+Delta Software Pvt. Ltd.

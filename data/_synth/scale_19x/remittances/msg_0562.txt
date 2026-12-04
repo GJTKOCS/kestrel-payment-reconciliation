@@ -1,0 +1,12 @@
+From: Kavya <kavya@willow.example>
+Date: 2027-04-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-1248; amount ₹0.53 lakh; paid on 11/04/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya
+Willow Packaging Ltd

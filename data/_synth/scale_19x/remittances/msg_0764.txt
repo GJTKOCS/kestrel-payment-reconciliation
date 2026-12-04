@@ -1,0 +1,10 @@
+From: Hari <hari@nilgiri.example>
+Date: 2027-01-06
+
+Hi team,
+
+Payment for #1644, amount inr 11,014.00, paid on 05 jan. 
+
+Regards,
+Hari
+Nilgiri Engineering Pvt Ltd

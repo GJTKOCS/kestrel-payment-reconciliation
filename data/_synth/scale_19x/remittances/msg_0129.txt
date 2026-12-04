@@ -1,0 +1,12 @@
+From: Arjun <arjun@lumina.example>
+Date: 2027-03-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 454; amount Rs.31,860.00; paid on 02/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Lumina Healthcare Private Limited

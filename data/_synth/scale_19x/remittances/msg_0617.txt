@@ -1,0 +1,10 @@
+From: Ritu <ritu@everest.example>
+Date: 2026-12-27
+
+Hi team,
+
+Payment for inv 1354, amount inr 5,752.96, paid on 25 dec. 
+
+Regards,
+Ritu
+Everest Agro Private Limited

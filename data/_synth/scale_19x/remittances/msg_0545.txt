@@ -1,0 +1,10 @@
+From: Nikhil <nikhil@varun.example>
+Date: 2027-02-09
+
+Hi team,
+
+Payment for inv 1222, amount inr 80,800.50, paid on 06 feb, utr 642538736271. 
+
+Regards,
+Nikhil
+Varun Motors Pvt. Ltd.

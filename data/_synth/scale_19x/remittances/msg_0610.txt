@@ -1,0 +1,12 @@
+From: Asha <asha@jade.example>
+Date: 2026-12-09
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1343; amount INR 32,170.63; paid on 09/12/2026. 
+
+Kindly confirm receipt.
+
+Regards,
+Asha
+Jade Exports LLP

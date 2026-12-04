@@ -1,0 +1,12 @@
+From: Pooja <pooja@orchid.example>
+Date: 2027-02-22
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2607; amount ₹0.14 lakh; paid on 21 Feb; UTR 642580924757. We have deducted the 1% early-payment discount of Rs.141.60 from the invoice total of INR 14,160.00.
+
+Kindly confirm receipt.
+
+Regards,
+Pooja
+Orchid Hospitality Pvt Ltd

@@ -1,0 +1,9 @@
+From: Leena <leena@banyan.example>
+Date: 2027-05-07
+
+Hi team,
+
+Payment for ks-1149, amount ₹5,23,510.33, paid on 06/05/2027. 
+
+Regards,
+Leena

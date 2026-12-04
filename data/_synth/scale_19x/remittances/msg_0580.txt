@@ -1,0 +1,10 @@
+From: John <john@kesari.example>
+Date: 2027-02-15
+
+Hi team,
+
+Payment for inv 1280, amount rs.21,240.00, paid on 15/02/2027. 
+
+Regards,
+John
+Kesari Engineering Pvt Ltd

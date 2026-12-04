@@ -1,0 +1,12 @@
+From: Asha <asha@golden.example>
+Date: 2027-04-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #95, bill no. 96, KS-0097; amount Rs.5,25,253.40; paid today; UTR 642591916825. 
+
+Kindly confirm receipt.
+
+Regards,
+Asha
+Golden Electronics Ltd

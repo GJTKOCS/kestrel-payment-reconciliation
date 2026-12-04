@@ -1,0 +1,10 @@
+From: Rohit <rohit@shakti.example>
+Date: 2027-01-14
+
+Hi team,
+
+Payment for inv 2590, amount inr 95,990.99, paid today, utr 642580303289. We have deducted the 1% early-payment discount of Rs.969.61 from the invoice total of INR 96,960.60.
+
+Regards,
+Rohit
+Shakti Electronics Pvt Ltd

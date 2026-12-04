@@ -1,0 +1,12 @@
+From: Anita <anita@bharat.example>
+Date: 2027-03-20
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1483; amount ₹0.73 lakh; paid on Thursday. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Bharat Exports Ltd

@@ -1,0 +1,9 @@
+From: Grace <grace@bharat.example>
+Date: 2027-03-11
+
+Hi team,
+
+Payment for inv 1960, ks-1961, ks/27-28/1962, #1963, amount inr 3,45,141.15, paid on 09 mar, utr 642564982050. 
+
+Regards,
+Grace

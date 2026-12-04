@@ -1,0 +1,10 @@
+From: Arjun <arjun@aurora.example>
+Date: 2027-01-25
+
+Hi team,
+
+Payment for bill no. 403, amount inr 86,516.71, paid on 23/01/2027. 
+
+Regards,
+Arjun
+Aurora Logistics Private Limited

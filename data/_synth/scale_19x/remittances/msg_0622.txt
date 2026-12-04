@@ -1,0 +1,12 @@
+From: Farhan <farhan@raven.example>
+Date: 2027-02-07
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1365; amount INR 31,860.00; paid on Friday. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Raven Healthcare Pvt Ltd

@@ -1,0 +1,12 @@
+From: Anita <anita@fortune.example>
+Date: 2027-05-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1316; amount INR 13,868.86; paid on 18/05/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Fortune Steel Pvt. Ltd.

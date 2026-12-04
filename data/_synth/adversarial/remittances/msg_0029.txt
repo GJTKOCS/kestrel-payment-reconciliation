@@ -1,0 +1,11 @@
+From: Lukas <lukas@orchid.example>
+Date: 2027-02-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 118; amount ₹88,500.00; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas

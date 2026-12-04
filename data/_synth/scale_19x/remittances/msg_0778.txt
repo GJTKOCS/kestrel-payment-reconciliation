@@ -1,0 +1,12 @@
+From: Pooja <pooja@janak.example>
+Date: 2027-04-26
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1676; amount ₹3.03 lakh; paid on 24/04/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Pooja
+Janak Paper Ltd

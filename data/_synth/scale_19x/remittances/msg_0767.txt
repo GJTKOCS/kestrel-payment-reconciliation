@@ -1,0 +1,12 @@
+From: Lukas <lukas@meridian.example>
+Date: 2027-03-18
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1648; amount Rs.1,06,200.00; paid on 16/03/2027; UTR 642558206265. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Meridian Infra Ltd

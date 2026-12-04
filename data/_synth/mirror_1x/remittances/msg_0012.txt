@@ -1,0 +1,10 @@
+From: John <john@mangal.example>
+Date: 2027-04-15
+
+Hi team,
+
+Payment for bill no. 126, amount inr 12,868.25, paid on 12 apr. 
+
+Regards,
+John
+Mangal Steel Ltd

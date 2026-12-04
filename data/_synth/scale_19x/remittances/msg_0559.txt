@@ -1,0 +1,10 @@
+From: Sneha <sneha@cedar.example>
+Date: 2027-04-23
+
+Hi team,
+
+Payment for bill no. 1241, amount ₹0.05 lakh, paid yesterday. 
+
+Regards,
+Sneha
+Cedar Motors Inc

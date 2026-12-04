@@ -1,0 +1,12 @@
+From: Rahul <rahul@kesari.example>
+Date: 2027-01-16
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-2628; amount INR 88,500.00; paid on Thursday. 
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Kesari Chemicals Ltd

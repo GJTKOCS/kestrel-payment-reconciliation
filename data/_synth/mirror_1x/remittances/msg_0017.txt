@@ -1,0 +1,12 @@
+From: John <john@mangal.example>
+Date: 2027-03-09
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for the January warehousing invoice for Nagpur; amount INR 70,800.00; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+John
+Mangal Steel Ltd

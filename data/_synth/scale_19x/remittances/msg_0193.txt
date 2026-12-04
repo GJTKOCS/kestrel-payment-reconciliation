@@ -1,0 +1,12 @@
+From: Karan <karan@trident.example>
+Date: 2027-01-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 553; amount ₹19,392.12; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Karan
+Trident Polymers Ltd

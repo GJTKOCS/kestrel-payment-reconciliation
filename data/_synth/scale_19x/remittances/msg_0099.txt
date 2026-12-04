@@ -1,0 +1,11 @@
+From: Sanjay <sanjay@surya.example>
+Date: 2027-02-02
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for the December freight handling invoice for Chennai; amount INR 53,100.00; paid yesterday; UTR 642500888533. 
+
+Kindly confirm receipt.
+
+Regards,
+Sanjay

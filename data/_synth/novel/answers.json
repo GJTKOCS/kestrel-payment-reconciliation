@@ -1,0 +1,1066 @@
+{
+"seed": "novel",
+"groups": [
+{
+"bank_ids": [
+"B0074"
+],
+"invoice_ids": [
+"I0003"
+],
+"tags": [
+"desc_d",
+"fx",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0097"
+],
+"invoice_ids": [
+"I0004"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0094"
+],
+"invoice_ids": [
+"I0005"
+],
+"tags": [
+"bank_fee",
+"desc_e",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0056"
+],
+"invoice_ids": [
+"I0006"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0108"
+],
+"invoice_ids": [
+"I0007"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0095"
+],
+"invoice_ids": [
+"I0008"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0088"
+],
+"invoice_ids": [
+"I0009"
+],
+"tags": [
+"desc_c",
+"gateway_fee",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0028"
+],
+"invoice_ids": [
+"I0010"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0065"
+],
+"invoice_ids": [
+"I0011"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0106"
+],
+"invoice_ids": [
+"I0012"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0023"
+],
+"invoice_ids": [
+"I0013"
+],
+"tags": [
+"desc_c",
+"gateway_fee",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0081"
+],
+"invoice_ids": [
+"I0014"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0003"
+],
+"invoice_ids": [
+"I0015"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0050"
+],
+"invoice_ids": [
+"I0016"
+],
+"tags": [
+"desc_e",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0070"
+],
+"invoice_ids": [
+"I0017"
+],
+"tags": [
+"bank_fee",
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0032"
+],
+"invoice_ids": [
+"I0018"
+],
+"tags": [
+"bank_fee",
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0075"
+],
+"invoice_ids": [
+"I0019"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0022"
+],
+"invoice_ids": [
+"I0020"
+],
+"tags": [
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0109"
+],
+"invoice_ids": [
+"I0021"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0054"
+],
+"invoice_ids": [
+"I0022"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0077"
+],
+"invoice_ids": [
+"I0023"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0084"
+],
+"invoice_ids": [
+"I0024"
+],
+"tags": [
+"bank_fee",
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0041"
+],
+"invoice_ids": [
+"I0025"
+],
+"tags": [
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0087"
+],
+"invoice_ids": [
+"I0026"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0044"
+],
+"invoice_ids": [
+"I0027"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0043"
+],
+"invoice_ids": [
+"I0028"
+],
+"tags": [
+"bank_fee",
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0046"
+],
+"invoice_ids": [
+"I0029"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0104"
+],
+"invoice_ids": [
+"I0030"
+],
+"tags": [
+"bank_fee",
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0064"
+],
+"invoice_ids": [
+"I0031"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0002"
+],
+"invoice_ids": [
+"I0032"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0005"
+],
+"invoice_ids": [
+"I0033"
+],
+"tags": [
+"desc_c",
+"gateway_fee",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0039"
+],
+"invoice_ids": [
+"I0034"
+],
+"tags": [
+"desc_c",
+"gateway_fee",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0096"
+],
+"invoice_ids": [
+"I0035"
+],
+"tags": [
+"desc_c",
+"gateway_fee",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0063"
+],
+"invoice_ids": [
+"I0036"
+],
+"tags": [
+"desc_c",
+"gateway_fee",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0102"
+],
+"invoice_ids": [
+"I0037",
+"I0038"
+],
+"tags": [
+"batch",
+"desc_d"
+]
+},
+{
+"bank_ids": [
+"B0093"
+],
+"invoice_ids": [
+"I0039",
+"I0040",
+"I0041",
+"I0042"
+],
+"tags": [
+"bank_fee",
+"batch",
+"desc_a"
+]
+},
+{
+"bank_ids": [
+"B0008"
+],
+"invoice_ids": [
+"I0043",
+"I0044"
+],
+"tags": [
+"batch",
+"desc_d"
+]
+},
+{
+"bank_ids": [
+"B0090"
+],
+"invoice_ids": [
+"I0045",
+"I0046",
+"I0047",
+"I0048"
+],
+"tags": [
+"batch",
+"desc_d"
+]
+},
+{
+"bank_ids": [
+"B0076",
+"B0098"
+],
+"invoice_ids": [
+"I0049"
+],
+"tags": [
+"split"
+]
+},
+{
+"bank_ids": [
+"B0053",
+"B0100"
+],
+"invoice_ids": [
+"I0050"
+],
+"tags": [
+"split"
+]
+},
+{
+"bank_ids": [
+"B0026"
+],
+"invoice_ids": [
+"I0051"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0045"
+],
+"invoice_ids": [
+"I0052"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0059"
+],
+"invoice_ids": [
+"I0053"
+],
+"tags": [
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0031"
+],
+"invoice_ids": [
+"I0055"
+],
+"tags": [
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0049"
+],
+"invoice_ids": [
+"I0056"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0019"
+],
+"invoice_ids": [
+"I0057"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0055"
+],
+"invoice_ids": [
+"I0058"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0018"
+],
+"invoice_ids": [
+"I0059"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0072"
+],
+"invoice_ids": [
+"I0060"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0061"
+],
+"invoice_ids": [
+"I0062"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0034"
+],
+"invoice_ids": [
+"I0063"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0016"
+],
+"invoice_ids": [
+"I0065"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0030"
+],
+"invoice_ids": [
+"I0066"
+],
+"tags": [
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0052"
+],
+"invoice_ids": [
+"I0067"
+],
+"tags": [
+"desc_d",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0011"
+],
+"invoice_ids": [
+"I0068"
+],
+"tags": [
+"desc_b",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0025"
+],
+"invoice_ids": [
+"I0069"
+],
+"tags": [
+"explained_discount",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0073"
+],
+"invoice_ids": [
+"I0070"
+],
+"tags": [
+"explained_discount",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0033"
+],
+"invoice_ids": [
+"I0109"
+],
+"tags": [
+"single",
+"tds"
+]
+},
+{
+"bank_ids": [
+"B0107"
+],
+"invoice_ids": [
+"I0110"
+],
+"tags": [
+"single",
+"tds"
+]
+},
+{
+"bank_ids": [
+"B0038"
+],
+"invoice_ids": [
+"I0111"
+],
+"tags": [
+"single",
+"tds"
+]
+},
+{
+"bank_ids": [
+"B0079"
+],
+"invoice_ids": [
+"I0112",
+"I0113",
+"I0141"
+],
+"tags": [
+"batch",
+"credit_note"
+]
+},
+{
+"bank_ids": [
+"B0051"
+],
+"invoice_ids": [
+"I0114",
+"I0115",
+"I0140"
+],
+"tags": [
+"batch",
+"credit_note"
+]
+},
+{
+"bank_ids": [
+"B0048"
+],
+"invoice_ids": [
+"I0116"
+],
+"tags": [
+"overpay_interest",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0068"
+],
+"invoice_ids": [
+"I0117"
+],
+"tags": [
+"round_off",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0015"
+],
+"invoice_ids": [
+"I0118"
+],
+"tags": [
+"round_off",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0091"
+],
+"invoice_ids": [
+"I0119"
+],
+"tags": [
+"single",
+"third_party"
+]
+},
+{
+"bank_ids": [
+"B0078"
+],
+"invoice_ids": [
+"I0120"
+],
+"tags": [
+"single",
+"third_party"
+]
+},
+{
+"bank_ids": [
+"B0101"
+],
+"invoice_ids": [
+"I0121",
+"I0122",
+"I0123"
+],
+"tags": [
+"batch",
+"gateway_fee",
+"gw_batch"
+]
+},
+{
+"bank_ids": [
+"B0020",
+"B0035",
+"B0042"
+],
+"invoice_ids": [
+"I0124"
+],
+"tags": [
+"split",
+"split3"
+]
+},
+{
+"bank_ids": [
+"B0058"
+],
+"invoice_ids": [
+"I0125",
+"I0126"
+],
+"tags": [
+"bank_fee",
+"batch",
+"desc_a",
+"fx",
+"mixed_ccy"
+]
+},
+{
+"bank_ids": [
+"B0066"
+],
+"invoice_ids": [
+"I0127"
+],
+"tags": [
+"advance",
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0099"
+],
+"invoice_ids": [
+"I0128"
+],
+"tags": [
+"advance",
+"bank_fee",
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0060"
+],
+"invoice_ids": [
+"I0129"
+],
+"tags": [
+"desc_a",
+"single",
+"very_late"
+]
+},
+{
+"bank_ids": [
+"B0006"
+],
+"invoice_ids": [
+"I0130"
+],
+"tags": [
+"desc_a",
+"single",
+"very_late"
+]
+},
+{
+"bank_ids": [
+"B0029"
+],
+"invoice_ids": [
+"I0131"
+],
+"tags": [
+"desc_a",
+"duplicate_first",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0021"
+],
+"invoice_ids": [
+"I0132"
+],
+"tags": [
+"bounce_repay",
+"desc_a",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0014"
+],
+"invoice_ids": [
+"I0002"
+],
+"tags": [
+"bank_fee",
+"desc_a",
+"fy_reuse",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0085"
+],
+"invoice_ids": [
+"I0142"
+],
+"tags": [
+"desc_a",
+"new_format",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0001"
+],
+"invoice_ids": [
+"I0143"
+],
+"tags": [
+"desc_a",
+"new_format",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0103"
+],
+"invoice_ids": [
+"I0134"
+],
+"tags": [
+"single",
+"xcust_ref"
+]
+},
+{
+"bank_ids": [
+"B0062"
+],
+"invoice_ids": [
+"I0136"
+],
+"tags": [
+"bank_fee",
+"desc_b",
+"fx",
+"shared_first_word",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0089"
+],
+"invoice_ids": [
+"I0137"
+],
+"tags": [
+"desc_b",
+"fx",
+"shared_first_word",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0047"
+],
+"invoice_ids": [
+"I0138"
+],
+"tags": [
+"desc_a",
+"keyword_name",
+"single"
+]
+},
+{
+"bank_ids": [
+"B0092"
+],
+"invoice_ids": [
+"I0139"
+],
+"tags": [
+"desc_a",
+"keyword_name",
+"single"
+]
+}
+]
+}

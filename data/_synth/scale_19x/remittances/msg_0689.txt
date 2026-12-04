@@ -1,0 +1,12 @@
+From: Lukas <lukas@garuda.example>
+Date: 2027-01-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 1496; amount ₹53,100.00; paid on 24 Jan. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Garuda Agro Private Limited

@@ -1,0 +1,12 @@
+From: Grace <grace@sterling.example>
+Date: 2027-02-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1037; amount Rs.14,160.00; paid on 27/02/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Sterling Hospitality Pvt. Ltd.

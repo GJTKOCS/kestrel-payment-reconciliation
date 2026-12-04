@@ -1,0 +1,12 @@
+From: Grace <grace@bharat.example>
+Date: 2027-03-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 553; amount INR 1,47,500.00; paid on 19 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Bharat Agro Ltd

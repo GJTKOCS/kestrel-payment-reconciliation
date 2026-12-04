@@ -1,0 +1,10 @@
+From: Rahul <rahul@garuda.example>
+Date: 2027-05-15
+
+Hi team,
+
+Payment for inv 1554, amount ₹26,550.00, paid on 14 may. 
+
+Regards,
+Rahul
+Garuda Software Pvt. Ltd.

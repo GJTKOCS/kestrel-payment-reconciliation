@@ -1,0 +1,9 @@
+From: Rahul <rahul@amber.example>
+Date: 2027-03-17
+
+Hi team,
+
+Payment for inv 421, amount ₹48,480.30, paid on 17/03/2027. 
+
+Regards,
+Rahul

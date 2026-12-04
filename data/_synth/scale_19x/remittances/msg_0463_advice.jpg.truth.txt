@@ -1,0 +1,13 @@
+PAYMENT ADVICE
+Ishan Engineering Ltd
+Advice No: PA/36373    Date: 2027-03-01
+To: Kestrel Supplies Pvt Ltd - Accounts Receivable
+
+Sr  Particulars
+----------------------------------------
+1.  inv 1077
+----------------------------------------
+Total amount paid: Rs.10,620.00
+Value date: 2027-02-26
+
+This is a system generated advice and does not require a signature.

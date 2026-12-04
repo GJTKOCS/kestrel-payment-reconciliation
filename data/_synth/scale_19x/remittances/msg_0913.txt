@@ -1,0 +1,10 @@
+From: Kavya <kavya@nova.example>
+Date: 2027-01-11
+
+Hi team,
+
+Payment for #2174, amount rs.93,886.70, paid on 08 jan. 
+
+Regards,
+Kavya
+Nova Engineering Ltd

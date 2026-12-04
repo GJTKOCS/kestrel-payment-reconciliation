@@ -1,0 +1,10 @@
+From: Nikhil <nikhil@pioneer.example>
+Date: 2027-03-10
+
+Hi team,
+
+Payment for inv 1477, amount ₹1,10,140.02, paid on sunday. 
+
+Regards,
+Nikhil
+Pioneer Software Private Limited

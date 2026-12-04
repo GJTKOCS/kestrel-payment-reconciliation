@@ -1,0 +1,12 @@
+From: Ritu <ritu@navkar.example>
+Date: 2027-01-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #77; amount ₹59,000.00; paid on 22/01/2027; UTR 642559953782. 
+
+Kindly confirm receipt.
+
+Regards,
+Ritu
+Navkar Textiles LLP

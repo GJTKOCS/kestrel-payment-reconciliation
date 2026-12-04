@@ -1,0 +1,12 @@
+From: Arjun <arjun@chandra.example>
+Date: 2027-01-19
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #150; amount ₹14,160.00; paid on 16 Jan. 
+
+Kindly confirm receipt.
+
+Regards,
+Arjun
+Chandra Pharma Ltd

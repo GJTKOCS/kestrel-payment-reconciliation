@@ -1,0 +1,12 @@
+From: Hari <hari@amber.example>
+Date: 2026-12-15
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 568; amount ₹0.53 lakh; paid on 15/12/2026. 
+
+Kindly confirm receipt.
+
+Regards,
+Hari
+Amber Foods Private Limited

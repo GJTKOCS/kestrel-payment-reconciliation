@@ -1,0 +1,12 @@
+From: Divya <divya@oasis.example>
+Date: 2027-04-14
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1226; amount ₹4.29 lakh; paid on 14 Apr; UTR 642538904930. 
+
+Kindly confirm receipt.
+
+Regards,
+Divya
+Oasis Agro Pvt. Ltd.

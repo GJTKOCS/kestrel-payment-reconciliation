@@ -1,0 +1,10 @@
+From: Nikhil <nikhil@varun.example>
+Date: 2027-01-09
+
+Hi team,
+
+Payment for ks-2357, ks/27-28/2358, #2359, amount inr 3,98,445.29, paid on 09/01/2027, utr 642570644678. 
+
+Regards,
+Nikhil
+Varun Motors Pvt. Ltd.

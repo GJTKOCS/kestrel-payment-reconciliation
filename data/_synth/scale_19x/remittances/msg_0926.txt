@@ -1,0 +1,9 @@
+From: Neha <neha@frontier.example>
+Date: 2027-04-30
+
+Hi team,
+
+Payment for ks-2250, bill no. 2251, bill no. 2252, amount inr 3,69,692.23, paid on tuesday, utr 642569054552. 
+
+Regards,
+Neha

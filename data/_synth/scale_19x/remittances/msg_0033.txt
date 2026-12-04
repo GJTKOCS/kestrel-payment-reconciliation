@@ -1,0 +1,12 @@
+From: Grace <grace@quantum.example>
+Date: 2026-12-26
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS/27-28/0259; amount INR 25,736.51; paid on 26/12/2026. 
+
+Kindly confirm receipt.
+
+Regards,
+Grace
+Quantum Electronics Private Limited

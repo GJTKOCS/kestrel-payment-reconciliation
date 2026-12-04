@@ -1,0 +1,10 @@
+From: Grace <grace@frontier.example>
+Date: 2027-04-25
+
+Hi team,
+
+Payment for bill no. 1452, amount ₹2.53 lakh, paid yesterday. 
+
+Regards,
+Grace
+Frontier Polymers LLC

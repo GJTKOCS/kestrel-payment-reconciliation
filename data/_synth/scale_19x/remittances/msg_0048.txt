@@ -1,0 +1,10 @@
+From: John <john@everest.example>
+Date: 2027-04-08
+
+Hi team,
+
+Payment for bill no. 300, amount inr 14,160.00, paid on 05 apr, utr 642596140397. 
+
+Regards,
+John
+Everest Motors Pvt Ltd

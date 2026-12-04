@@ -1,0 +1,10 @@
+From: Manoj <manoj@cobalt.example>
+Date: 2027-03-12
+
+Hi team,
+
+Payment for bill no. 1734, ks-1735, amount ₹2.50 lakh, paid today, utr 642561625135. 
+
+Regards,
+Manoj
+Cobalt Engineering LLP

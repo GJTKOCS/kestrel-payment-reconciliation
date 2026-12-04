@@ -1,0 +1,12 @@
+From: Lukas <lukas@dhruv.example>
+Date: 2026-11-25
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 240; amount INR 2,99,825.61; paid on 25 Nov; UTR 642583939977. We have deducted the 2% early-payment discount of Rs.6,118.89 from the invoice total of INR 3,05,944.50.
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Dhruv Electronics LLP

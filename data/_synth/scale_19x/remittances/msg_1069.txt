@@ -1,0 +1,10 @@
+From: Anita <anita@indigo.example>
+Date: 2026-12-16
+
+Hi team,
+
+Payment for bill no. 2591, amount rs.26,019.00, paid today. We have deducted the 2% early-payment discount of Rs.531.00 from the invoice total of INR 26,550.00.
+
+Regards,
+Anita
+Indigo Ceramics Pvt Ltd

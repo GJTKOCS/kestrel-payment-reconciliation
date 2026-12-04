@@ -1,0 +1,12 @@
+From: John <john@nova.example>
+Date: 2027-02-01
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2568; amount Rs.59,000.00; paid on 30/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+John
+Nova Software Private Limited

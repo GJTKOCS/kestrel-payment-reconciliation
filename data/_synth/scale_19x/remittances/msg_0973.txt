@@ -1,0 +1,12 @@
+From: Deepak <deepak@ganga.example>
+Date: 2027-02-02
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2409; amount ₹0.36 lakh; paid on Saturday; UTR 642572102601. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Ganga Engineering Ltd

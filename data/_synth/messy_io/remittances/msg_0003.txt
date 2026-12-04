@@ -1,0 +1,10 @@
+From: Hari <hari@pioneer.example>
+Date: 2027-02-25
+
+Hi team,
+
+Payment for #42, amount ₹0.41 lakh, paid yesterday. 
+
+Regards,
+Hari
+Pioneer Steel Private Limited

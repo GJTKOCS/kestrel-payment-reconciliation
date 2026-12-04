@@ -1,0 +1,11 @@
+From: Kavya <kavya@fortune.example>
+Date: 2027-01-30
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2634; amount ₹53,100.00; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Kavya

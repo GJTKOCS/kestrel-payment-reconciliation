@@ -1,0 +1,12 @@
+From: Deepak <deepak@ganga.example>
+Date: 2027-04-18
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 386; amount ₹0.14 lakh; paid on 15 Apr. 
+
+Kindly confirm receipt.
+
+Regards,
+Deepak
+Ganga Engineering Ltd

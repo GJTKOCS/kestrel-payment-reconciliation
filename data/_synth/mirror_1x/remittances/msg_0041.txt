@@ -1,0 +1,11 @@
+From: Amit <amit@aditya.example>
+Date: 2027-04-23
+
+Dear Kestrel Supplies Accounts Team,
+
+Namaste! Humne payment for inv 186, #187, KS-0188, KS-0189; amount ₹2.73 lakh; paid yesterday; UTR 642582521249. 
+
+By the way, we recently welcomed a new colleague to our team. Aapke saath kaam karke achha lagta hai.
+
+Regards,
+Amit

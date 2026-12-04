@@ -1,0 +1,12 @@
+From: John <john@delta.example>
+Date: 2027-01-13
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 783; amount INR 88,500.00; paid on 12/01/2027; UTR 642518421576. 
+
+Kindly confirm receipt.
+
+Regards,
+John
+Delta Motors Pvt. Ltd.

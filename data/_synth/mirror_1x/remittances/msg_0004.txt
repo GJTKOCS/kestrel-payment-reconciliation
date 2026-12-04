@@ -1,0 +1,12 @@
+From: Zoya <zoya@harmony.example>
+Date: 2027-03-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #117; amount ₹48,480.30; paid on 12 Mar; UTR 642579351894. 
+
+Kindly confirm receipt.
+
+Regards,
+Zoya
+Harmony Pharma Pvt. Ltd.

@@ -1,0 +1,12 @@
+From: Tara <tara@varun.example>
+Date: 2027-02-26
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2421; amount INR 29,200.00; paid yesterday; UTR 642573167811. This is part 1 of 2, balance to follow.
+
+Kindly confirm receipt.
+
+Regards,
+Tara
+Varun Electronics LLP

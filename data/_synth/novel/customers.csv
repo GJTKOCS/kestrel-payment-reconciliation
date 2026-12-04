@@ -1,0 +1,39 @@
+customer_id,legal_name,known_aliases,notes
+C001,Frontier Agro Pvt. Ltd.,,
+C002,Crescent Foods Pvt. Ltd.,,
+C003,Ivory Retail Pvt. Ltd.,IVORY RETAIL; IVORY RETA,
+C004,Garuda Retail LLP,GARUDA RET,
+C005,Surya Paper Pvt. Ltd.,SURYA PAPER,
+C006,Mahima Paper Ltd,MAHIMA PAPER,
+C007,Beacon Electronics Ltd,BEACON ELECTRONICS,
+C008,Mangal Chemicals LLP,,
+C009,Banyan Pharma Pvt. Ltd.,BANYAN PHARMA; BANYAN PHARMA,
+C010,Ishan Pharma Pvt. Ltd.,ISHAN PHARMA,
+C011,Aurora Foods Ltd,,
+C012,Aurora Infra Private Limited,AURORA INFRA,
+C013,Jade Chemicals Private Limited,JADE CHEMICALS,
+C014,Eastern Motors Private Limited,,
+C015,Nova Software Ltd,NOVA SOFTWARE; NOVA SOFTWA,
+C016,Dhruv Pharma Pvt Ltd,DHRUV PHARMA,
+C017,Meridian Healthcare LLP,MERIDIAN HEALTHCARE,
+C018,Chandra Steel Pvt Ltd,CHANDRA STEEL,
+C019,Oasis Logistics Private Limited,OASIS LOGI,
+C020,Yamuna Electronics LLP,YAMUNA ELE,
+C021,Amber Agro LLP,AMBER AGRO,
+C022,Everest Software Pvt. Ltd.,EVEREST SOFTWARE; EVEREST SOF,
+C023,Agni Textiles Private Limited,,
+C024,Nova Logistics Pvt Ltd,NOVA LOGISTICS; NOVA LOGIST,
+C025,Zephyr Steel Ltd,ZEPHYR STEEL; ZEPHYR STEEL,
+C026,Ivory Hospitality LLP,,Customer trades as 'SnackStop' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C027,Horizon Polymers Pvt. Ltd.,HORIZON POLYMERS; HORIZON POLYM,Customer trades as 'CraftCorner' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C028,Unity Healthcare Corp,UNITY HEALTHCARE; UNITY HEALTH,Invoices raised in USD; customer remits by SWIFT.
+C029,Apex Electronics Corp,,Invoices raised in USD; customer remits by SWIFT.
+C030,Navkar Textiles LLP,NAVKAR TEXTILES,"Fortnightly retainer, fixed fee, net 15."
+C031,Saraswati Motors LLP,SARASWATI MOTOR,"Fortnightly retainer, fixed fee, net 15."
+C032,Kiran Electronics Ltd,KIRAN ELECTRONICS,"Fortnightly retainer, fixed fee, net 15."
+C033,Tejas Pharma Pvt. Ltd.,TEJAS PHARMA,Customer trades as 'CraftCorner80' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C034,Aurora Ceramics Corp,AURORA CERAMICS,Invoices raised in USD; customer remits by SWIFT.
+C035,Surya Hospitality Pvt. Ltd.,,
+C036,Nilgiri Foods LLC,NILGIRI FOODS; NILGIRI FOO,Invoices raised in USD; customer remits by SWIFT.
+C037,Nilgiri Packaging SAS,NILGIRI PACKAGING,Invoices raised in EUR; customer remits by SWIFT.
+C038,Sterling Refund Solutions Pvt Ltd,STERLING REFU,

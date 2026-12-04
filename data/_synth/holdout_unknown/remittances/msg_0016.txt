@@ -1,0 +1,10 @@
+From: Rahul <rahul@aurora.example>
+Date: 2027-01-14
+
+Hi team,
+
+Payment for #111, amount ₹1.06 lakh, paid on 13 jan. 
+
+Regards,
+Rahul
+Aurora Software Private Limited

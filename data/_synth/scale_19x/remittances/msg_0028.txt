@@ -1,0 +1,12 @@
+From: Lukas <lukas@meridian.example>
+Date: 2027-01-04
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for the November housekeeping invoice for Vapi; amount INR 2,06,500.00; paid on 01/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Lukas
+Meridian Infra Ltd

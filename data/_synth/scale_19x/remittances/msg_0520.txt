@@ -1,0 +1,10 @@
+From: Farhan <farhan@frontier.example>
+Date: 2027-02-06
+
+Hi team,
+
+Payment for bill no. 1177, amount ₹1,28,682.54, paid on 05/02/2027, utr 642536942681. 
+
+Regards,
+Farhan
+Frontier Agro Pvt. Ltd.

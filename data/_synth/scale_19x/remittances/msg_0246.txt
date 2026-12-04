@@ -1,0 +1,12 @@
+From: Farhan <farhan@frontier.example>
+Date: 2027-03-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 652; amount INR 5,900.00; paid on 25/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Frontier Agro Pvt. Ltd.

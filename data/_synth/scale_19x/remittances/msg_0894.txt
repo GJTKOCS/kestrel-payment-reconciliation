@@ -1,0 +1,12 @@
+From: Isha <isha@orchid.example>
+Date: 2027-01-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2093, inv 2094, inv 2095; amount ₹3.54 lakh; paid on 01 Jan; UTR 642566850112. 
+
+Kindly confirm receipt.
+
+Regards,
+Isha
+Orchid Healthcare Private Limited

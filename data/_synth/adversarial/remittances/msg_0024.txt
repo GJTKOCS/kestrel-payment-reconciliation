@@ -1,0 +1,12 @@
+From: Priya <priya@horizon.example>
+Date: 2027-01-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 101, bill no. 102, KS/27-28/0103; amount ₹0.60 lakh; paid today; UTR 642537387926. 
+
+Kindly confirm receipt.
+
+Regards,
+Priya
+Horizon Textiles Pvt. Ltd.

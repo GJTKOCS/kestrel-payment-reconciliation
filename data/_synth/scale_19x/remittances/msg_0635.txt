@@ -1,0 +1,12 @@
+From: Vikram <vikram@vistara.example>
+Date: 2027-05-11
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 1391; amount INR 37,706.90; paid on 09/05/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Vikram
+Vistara Packaging Pvt Ltd

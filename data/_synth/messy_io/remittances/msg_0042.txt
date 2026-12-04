@@ -1,0 +1,12 @@
+From: Asha <asha@golden.example>
+Date: 2027-03-16
+
+Please find below payments made:
+| Date | Item | Amount |
+| 2024-05-15 | Licence | $500.00 |
+| 2024-05-22 | Hardware | $1,200.00 |
+Please send a statement.
+
+Regards,
+Asha
+Golden Electronics Ltd

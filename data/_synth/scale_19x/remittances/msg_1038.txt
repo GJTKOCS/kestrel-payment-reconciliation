@@ -1,0 +1,12 @@
+From: Isha <isha@mangal.example>
+Date: 2027-03-01
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2474; amount ₹0.89 lakh; paid on 01/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Isha
+Mangal Engineering Pvt. Ltd.

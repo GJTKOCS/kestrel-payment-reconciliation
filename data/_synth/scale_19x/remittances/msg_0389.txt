@@ -1,0 +1,12 @@
+From: Rohit <rohit@cobalt.example>
+Date: 2027-02-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-0933; amount INR 2,69,335.00; paid on 02/02/2027; UTR 642525488082. 
+
+Kindly confirm receipt.
+
+Regards,
+Rohit
+Cobalt Software Pvt Ltd

@@ -1,0 +1,8 @@
+From: Anita <anita@beacon.example>
+Date: 2027-04-04
+
+Payment for inv 131 of INR 31,860.00 has been approved and will be released in the coming days.
+
+Regards,
+Anita
+Beacon Electronics Ltd

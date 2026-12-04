@@ -1,0 +1,12 @@
+From: Amit <amit@omega.example>
+Date: 2027-03-21
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #1866, bill no. 1867, KS-1868, bill no. 1869; amount Rs.1,21,216.32; paid on 19 Mar. 
+
+Kindly confirm receipt.
+
+Regards,
+Amit
+Omega Motors Pvt. Ltd.

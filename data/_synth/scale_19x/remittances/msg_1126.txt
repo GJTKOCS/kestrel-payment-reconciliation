@@ -1,0 +1,11 @@
+From: Tara <tara@mahima.example>
+Date: 2027-01-14
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-2648; amount ₹0.10 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Tara

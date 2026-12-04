@@ -1,0 +1,12 @@
+From: Pooja <pooja@everest.example>
+Date: 2027-03-28
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 558; amount Rs.26,235.10; paid yesterday. 
+
+Kindly confirm receipt.
+
+Regards,
+Pooja
+Everest Foods Pvt. Ltd.

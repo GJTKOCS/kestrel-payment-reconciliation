@@ -1,0 +1,10 @@
+From: Leena <leena@banyan.example>
+Date: 2026-12-28
+
+Hi team,
+
+Payment for bill no. 1230, amount rs.603.32, paid on friday. 
+
+Regards,
+Leena
+Banyan Foods Corp

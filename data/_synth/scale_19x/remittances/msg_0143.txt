@@ -1,0 +1,9 @@
+From: Asha <asha@banyan.example>
+Date: 2027-03-06
+
+Hi team,
+
+Payment for ks-0477, amount ₹538.03, paid on 03/03/2027. 
+
+Regards,
+Asha

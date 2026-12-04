@@ -1,0 +1,12 @@
+From: Omar <omar@banyan.example>
+Date: 2027-01-06
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 2086; amount ₹2.99 lakh; paid on 06/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Omar
+Banyan Paper Private Limited

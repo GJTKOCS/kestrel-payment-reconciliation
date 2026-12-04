@@ -1,0 +1,12 @@
+From: Neha <neha@nova.example>
+Date: 2027-01-08
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS/27-28/0217; amount Rs.14,685.34; paid on 07 Jan; UTR 642592890963. 
+
+Kindly confirm receipt.
+
+Regards,
+Neha
+Nova Chemicals Pvt Ltd

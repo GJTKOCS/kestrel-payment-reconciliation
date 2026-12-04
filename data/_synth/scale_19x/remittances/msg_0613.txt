@@ -1,0 +1,12 @@
+From: Farhan <farhan@horizon.example>
+Date: 2027-01-06
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for KS-1347; amount ₹14,160.00; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Farhan
+Horizon Packaging LLP

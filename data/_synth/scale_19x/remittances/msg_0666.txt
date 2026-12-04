@@ -1,0 +1,10 @@
+From: Pooja <pooja@delta.example>
+Date: 2027-03-07
+
+Hi team,
+
+Payment for bill no. 1457, amount ₹88,500.00, paid on 06 mar, utr 642549635013. 
+
+Regards,
+Pooja
+Delta Software Pvt. Ltd.

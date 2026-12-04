@@ -1,0 +1,10 @@
+From: Asha <asha@kailash.example>
+Date: 2027-04-04
+
+Hi team,
+
+Payment for inv 347, amount ₹1.35 lakh, paid on 03/04/2027. 
+
+Regards,
+Asha
+Kailash Textiles Private Limited

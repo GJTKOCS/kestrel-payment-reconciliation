@@ -1,0 +1,10 @@
+From: Kavya <kavya@trident.example>
+Date: 2027-03-03
+
+Hi team,
+
+Payment for bill no. 569, amount ₹0.53 lakh, paid today. 
+
+Regards,
+Kavya
+Trident Motors Pvt. Ltd.

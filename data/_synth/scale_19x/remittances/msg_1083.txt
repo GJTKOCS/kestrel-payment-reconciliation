@@ -1,0 +1,12 @@
+From: Rahul <rahul@cobalt.example>
+Date: 2027-01-02
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #2605; amount Rs.40,474.00; paid on 02/01/2027. We have deducted the 2% early-payment discount of Rs.826.00 from the invoice total of INR 41,300.00.
+
+Kindly confirm receipt.
+
+Regards,
+Rahul
+Cobalt Healthcare Ltd

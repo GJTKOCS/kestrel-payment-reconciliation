@@ -1,0 +1,10 @@
+From: Hari <hari@oasis.example>
+Date: 2027-03-19
+
+Hi team,
+
+Payment for #139, bill no. 140, amount ₹59,221.37, paid on tuesday, utr 642560864408. Net of credit note KS/CN/27-28/0003 for Rs.2,908.82.
+
+Regards,
+Hari
+Oasis Logistics Private Limited

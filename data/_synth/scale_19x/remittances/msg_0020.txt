@@ -1,0 +1,10 @@
+From: Leena <leena@ember.example>
+Date: 2027-05-14
+
+Hi team,
+
+Payment for ks/27-28/0239, amount inr 2,14,161.15, paid on 13/05/2027. 
+
+Regards,
+Leena
+Ember Engineering Ltd

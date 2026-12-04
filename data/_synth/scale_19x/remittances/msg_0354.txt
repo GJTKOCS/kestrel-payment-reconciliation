@@ -1,0 +1,12 @@
+From: Tara <tara@ishan.example>
+Date: 2027-01-04
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for inv 861; amount Rs.10,614.10; paid on 04/01/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Tara
+Ishan Chemicals LLP

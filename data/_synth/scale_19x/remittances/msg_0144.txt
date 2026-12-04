@@ -1,0 +1,10 @@
+From: Neha <neha@nova.example>
+Date: 2027-05-06
+
+Hi team,
+
+Payment for bill no. 477, amount rs.5,900.00, paid yesterday. 
+
+Regards,
+Neha
+Nova Chemicals Pvt Ltd

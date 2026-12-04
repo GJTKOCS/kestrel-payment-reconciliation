@@ -1,0 +1,10 @@
+From: Anita <anita@sapphire.example>
+Date: 2027-02-23
+
+Hi team,
+
+Payment for ks/27-28/2592, amount ₹26,284.50, paid on 23/02/2027, utr 642580323307. We have deducted the 1% early-payment discount of Rs.265.50 from the invoice total of INR 26,550.00.
+
+Regards,
+Anita
+Sapphire Textiles Ltd

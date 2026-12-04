@@ -1,0 +1,12 @@
+From: Leena <leena@nova.example>
+Date: 2027-03-03
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 2641; amount INR 1,28,682.54; paid on 01/03/2027. 
+
+Kindly confirm receipt.
+
+Regards,
+Leena
+Nova Electronics Pvt. Ltd.

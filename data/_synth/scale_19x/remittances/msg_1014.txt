@@ -1,0 +1,10 @@
+From: Deepak <deepak@golden.example>
+Date: 2026-12-30
+
+Hi team,
+
+Payment for inv 2432, amount ₹9,100.00, paid yesterday. This is part 1 of 2, balance to follow.
+
+Regards,
+Deepak
+Golden Motors Ltd

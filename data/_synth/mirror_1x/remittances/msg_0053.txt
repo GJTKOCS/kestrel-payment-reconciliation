@@ -1,0 +1,10 @@
+From: Deepak <deepak@harmony.example>
+Date: 2027-01-16
+
+Hi team,
+
+Payment for inv 222, amount ₹0.89 lakh, paid yesterday, utr 642583247586. 
+
+Regards,
+Deepak
+Harmony Pharma Private Limited

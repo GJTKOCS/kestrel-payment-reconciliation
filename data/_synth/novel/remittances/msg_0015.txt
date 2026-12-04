@@ -1,0 +1,12 @@
+From: Ritu <ritu@aurora.example>
+Date: 2027-02-12
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for #56; amount Rs.24,240.15; paid today; UTR 642559288270. 
+
+Kindly confirm receipt.
+
+Regards,
+Ritu
+Aurora Foods Ltd

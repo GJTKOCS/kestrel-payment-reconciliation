@@ -1,0 +1,12 @@
+From: Anita <anita@unity.example>
+Date: 2027-03-24
+
+Dear Accounts Team,
+
+This is to inform you that we have made the payment for bill no. 352; amount ₹0.27 lakh; paid today. 
+
+Kindly confirm receipt.
+
+Regards,
+Anita
+Unity Foods Private Limited
